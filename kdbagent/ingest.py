@@ -118,14 +118,15 @@ def extract_paper(agent, pdf: Path, context: int, known: list[str], pages_per_ch
     async def run(job, gate):
         chunk, prompt = job
         async with gate:
-            for attempt in range(3):
+            for attempt in range(10):
                 try:
-                    return (await agent.run(prompt, deps=chunk, model_settings={"max_tokens": 16000})).output
+                    return (await agent.run(prompt, deps=chunk, model_settings={"max_tokens": 32000})).output
                 except Exception as e:  # a chunk the model could not get right is dropped, the rest are kept
-                    if attempt == 2 or "402" in str(e):
+                    limited = "429" in str(e) or "Rate limit" in str(e)
+                    if "402" in str(e) or attempt == 9 or (not limited and attempt >= 2):
                         log(f"  pages {chunk.pages}: dropped ({type(e).__name__}: {str(e)[:160]})")
                         return X.ChunkFacts()
-                    await asyncio.sleep(3)
+                    await asyncio.sleep(30 if limited else 3)
 
     async def all_chunks():
         gate = asyncio.Semaphore(workers)
