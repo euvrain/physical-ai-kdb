@@ -90,6 +90,10 @@ Evidence rules:
   text. Do not join sentences, do not fix typos, do not quote headings or table cells as quotes.
 - For a result, copy row_label exactly as the row starts in the table and the value exactly as printed.
 - Side-by-side tables: read them one column at a time; the column header tells you the suite or perturbation.
+- Robustness benchmarks built on another benchmark (such as LIBERO-Plus on LIBERO) often add a column for the
+  unperturbed setting ("Original", "Clean", "Standard"). That column reports the base benchmark: use the base
+  benchmark's key for benchmark and suite and leave perturbation null. A column that sums up all perturbations
+  ("Total", "Overall", "Avg.") uses the robustness benchmark's key and the general perturbation key.
 - If you cannot copy the evidence exactly, leave the fact out.
 
 Menus (use the key before the colon):
