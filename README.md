@@ -10,9 +10,10 @@ supports it, and that span is highlighted in `kdb/annotated/<arxiv-id>.pdf`.
 
 | What | Link |
 |---|---|
-| Submission 1 lake export (30 papers) | _Google Drive folder: add link_ |
-| Submission 2 lake export (after LIBERO-Plus) | _Google Drive folder: add link_ |
-| Demo video | _add link_ |
+| Submission 1 lake export (30 papers, snapshot 202) | [taylor-mcdonald-202](https://drive.google.com/drive/folders/14oAwL6GKEXxPRMCh3fDPi68vXAJ_GyxB?usp=sharing) |
+| Submission 2 lake export (after LIBERO-Plus, snapshot 210) | [taylor-mcdonald-210](https://drive.google.com/drive/folders/1s-k_7T99P2vmVePTpKrFifUs4TMs5--3?usp=sharing) |
+| Demo video | [screen recording](https://drive.google.com/file/d/1Kf5a8_mHwNyqdg8OfoJgwUT6Ge9Q2HyO/view?usp=sharing) |
+| Submission 2 findings report | [findings/submission2-findings.pdf](findings/submission2-findings.pdf) |
 
 ## Model
 
