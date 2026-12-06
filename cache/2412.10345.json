@@ -1,0 +1,1047 @@
+[
+ {
+  "models": [
+   {
+    "quote": "We introduce TraceVLA, a 7B-parameter VLA model fine-tuned from OpenVLA using our novel visual trace prompting dataset, which includes 150K robot manipulation trajectories as shown in Figure 1.",
+    "page": 2,
+    "name": "TraceVLA",
+    "aliases": [
+     "TraceVLA-7B"
+    ],
+    "description": "TraceVLA is a 7B-parameter vision-language-action model fine-tuned from OpenVLA with visual trace prompting.",
+    "is_vla": true
+   },
+   {
+    "quote": "In additional, we finetuned a more compact VLA model, TraceVLA-Phi3, using the 4B-parameter Phi-3-Vision as a backbone on the OpenX-Embodiments dataset, which comprises 970K trajectories across diverse robot embodiments, tasks, and scenes.",
+    "page": 2,
+    "name": "TraceVLA-Phi3",
+    "aliases": [],
+    "description": "TraceVLA-Phi3 is a 4B-parameter vision-language-action model using Phi-3-Vision as a backbone.",
+    "is_vla": true
+   },
+   {
+    "quote": "We develop a new TraceVLA model by finetuning OpenVLA on our own collected dataset of 150K robot manipulation trajectories using visual trace prompting.",
+    "page": 1,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a generalist vision-language-action baseline model.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "In additional, we finetuned a more compact VLA model, TraceVLA-Phi3, using the 4B-parameter Phi-3-Vision as a backbone on the OpenX-Embodiments dataset, which comprises 970K trajectories across diverse robot embodiments, tasks, and scenes.",
+    "page": 2,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OpenX-Embodiments",
+     "Open-X-Embodiment"
+    ],
+    "description": "The OpenX-Embodiments dataset contains 970,000 trajectories across multiple robot embodiments, tasks, and environments.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "In additional, we finetuned a more compact VLA model, TraceVLA-Phi3, using the 4B-parameter Phi-3-Vision as a backbone on the OpenX-Embodiments dataset, which comprises 970K trajectories across diverse robot embodiments, tasks, and scenes.",
+    "page": 2,
+    "model": "TraceVLA-Phi3",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "TraceVLAandTraceVLA-Phi3: FinetunedfromOpenVLAandOpenVLA-Phi3withvisualtraceprompting.",
+    "page": 5,
+    "name": "TraceVLA",
+    "aliases": [],
+    "description": "TraceVLA is a 7B vision-language-action model fine-tuned from OpenVLA with visual trace prompting.",
+    "is_vla": true
+   },
+   {
+    "quote": "TraceVLAandTraceVLA-Phi3: FinetunedfromOpenVLAandOpenVLA-Phi3withvisualtraceprompting.",
+    "page": 5,
+    "name": "TraceVLA-Phi3",
+    "aliases": [],
+    "description": "TraceVLA-Phi3 is a 4B vision-language-action model fine-tuned from OpenVLA-Phi3 with visual trace prompting.",
+    "is_vla": true
+   },
+   {
+    "quote": "OpenVLA(Kimetal.,2024): A7BparameterVLAtrainedontheOpen-X-Embodiment(Collaborationetal.,2023a)Dataset,representinglarge-scalegeneralistpolicies.",
+    "page": 5,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a 7B parameter vision-language-action model trained on the Open X-Embodiment dataset.",
+    "is_vla": true
+   },
+   {
+    "quote": "OpenVLA-Phi3: A4.5BparameterVLApretrainedmodelusingPhi-3-Visionasbackbone.",
+    "page": 5,
+    "name": "OpenVLA-Phi3",
+    "aliases": [],
+    "description": "OpenVLA-Phi3 is a 4.5B parameter pretrained VLA model using Phi-3-Vision as its backbone.",
+    "is_vla": true
+   },
+   {
+    "quote": "Octo-Base(Teametal.,2024): A93Mparametertransformer-basedpolicytrainedon800ktrajectoriesfromtheOpen-X-EmbodimentDataset.",
+    "page": 5,
+    "name": "Octo-Base",
+    "aliases": [],
+    "description": "Octo-Base is a 93M parameter transformer-based robot policy trained on 800k trajectories from the Open X-Embodiment dataset.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT1-X(Collaborationetal.,2023a): Acompact35MparametermodeltrainedonthesamedatasetasOcto-Base,exemplifyingefficientarchitectures.",
+    "page": 5,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT1-X is a 35M parameter model trained on the Open X-Embodiment dataset.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Tocreateourdatasetwithvisualtraceannotations,weappliedourvisualtracegenerationpipelinetothefollowingtrainingdatasets: BridgeData-v2(Walkeetal.,2023),GoogleRT1Robotdatasets(Bro-hanetal.,2022),aswellasto120demonstrationscollectedfrom4manipulationtasksonourWidowX-250 Robot setup for downstream evaluation.",
+    "page": 5,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData-v2 contains robot demonstration trajectories used for training robot manipulation policies.",
+    "collection": [
+     "teleoperation",
+     "scripted-policy"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "Tocreateourdatasetwithvisualtraceannotations,weappliedourvisualtracegenerationpipelinetothefollowingtrainingdatasets: BridgeData-v2(Walkeetal.,2023),GoogleRT1Robotdatasets(Bro-hanetal.,2022),aswellasto120demonstrationscollectedfrom4manipulationtasksonourWidowX-250 Robot setup for downstream evaluation.",
+    "page": 5,
+    "name": "Google RT-1 Dataset",
+    "aliases": [],
+    "description": "The Google RT1 Robot dataset contains robot trajectories collected for training manipulation models.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [
+     "google-robot"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "FortheVLAmodels,westartedwithOpenVLA(Kimetal.,2024),a7BVLAmodelbasedonthePrismatic vision-language model (Karamcheti et al., 2024), trained on the Open X-Embodimentdataset(Collaborationetal.,2023a).",
+    "page": 5,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a multi-robot dataset used to train generalist vision-language-action policies.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "FortheVLAmodels,westartedwithOpenVLA(Kimetal.,2024),a7BVLAmodelbasedonthePrismatic vision-language model (Karamcheti et al., 2024), trained on the Open X-Embodimentdataset(Collaborationetal.,2023a).",
+    "page": 5,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "Additionally,wepretraineda4BVLAmodelwithPhi3-VisionasitsbackboneVLM(Abdinetal.,2024a),ontheOpenX-Embodimentdatasetusingabatchsizeof4096for30epochswith32H100GPUs,followingthesamerecipeasOpenVLA.",
+    "page": 5,
+    "model": "OpenVLA-Phi3",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": [
+   {
+    "model": "OpenVLA-Phi3",
+    "page": 6,
+    "row_label": "OpenVLA-Phi3",
+    "column_header": "MoveNear",
+    "value": "46.1%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-Phi3",
+    "page": 6,
+    "row_label": "OpenVLA-Phi3",
+    "column_header": "PickCokeCan",
+    "value": "46.7%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-Phi3",
+    "page": 6,
+    "row_label": "OpenVLA-Phi3",
+    "column_header": "Open/Close Drawer",
+    "value": "22.5%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-Phi3",
+    "page": 6,
+    "row_label": "OpenVLA-Phi3",
+    "column_header": "MoveNear",
+    "value": "51.9%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-Phi3",
+    "page": 6,
+    "row_label": "OpenVLA-Phi3",
+    "column_header": "PickCokeCan",
+    "value": "49.7%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-Phi3",
+    "page": 6,
+    "row_label": "OpenVLA-Phi3",
+    "column_header": "Open/Close Drawer",
+    "value": "22.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-Phi3",
+    "page": 6,
+    "row_label": "OpenVLA-Phi3",
+    "column_header": "OverallPerformance",
+    "value": "39.9%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA-Phi3",
+    "page": 6,
+    "row_label": "TraceVLA-Phi3",
+    "column_header": "MoveNear",
+    "value": "50.4%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA-Phi3",
+    "page": 6,
+    "row_label": "TraceVLA-Phi3",
+    "column_header": "PickCokeCan",
+    "value": "52.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA-Phi3",
+    "page": 6,
+    "row_label": "TraceVLA-Phi3",
+    "column_header": "Open/Close Drawer",
+    "value": "31.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA-Phi3",
+    "page": 6,
+    "row_label": "TraceVLA-Phi3",
+    "column_header": "MoveNear",
+    "value": "55.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA-Phi3",
+    "page": 6,
+    "row_label": "TraceVLA-Phi3",
+    "column_header": "PickCokeCan",
+    "value": "52.4%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA-Phi3",
+    "page": 6,
+    "row_label": "TraceVLA-Phi3",
+    "column_header": "Open/Close Drawer",
+    "value": "23.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA-Phi3",
+    "page": 6,
+    "row_label": "TraceVLA-Phi3",
+    "column_header": "OverallPerformance",
+    "value": "44.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA",
+    "column_header": "MoveNear",
+    "value": "47.1%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA",
+    "column_header": "PickCokeCan",
+    "value": "15.3%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA",
+    "column_header": "Open/Close Drawer",
+    "value": "49.5%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA",
+    "column_header": "MoveNear",
+    "value": "54.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA",
+    "column_header": "PickCokeCan",
+    "value": "52.8%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA",
+    "column_header": "Open/Close Drawer",
+    "value": "22.5%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA",
+    "column_header": "OverallPerformance",
+    "value": "40.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 6,
+    "row_label": "TraceVLA",
+    "column_header": "MoveNear",
+    "value": "53.7%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 6,
+    "row_label": "TraceVLA",
+    "column_header": "PickCokeCan",
+    "value": "28.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 6,
+    "row_label": "TraceVLA",
+    "column_header": "Open/Close Drawer",
+    "value": "57.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 6,
+    "row_label": "TraceVLA",
+    "column_header": "MoveNear",
+    "value": "56.4%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 6,
+    "row_label": "TraceVLA",
+    "column_header": "PickCokeCan",
+    "value": "60.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 6,
+    "row_label": "TraceVLA",
+    "column_header": "Open/Close Drawer",
+    "value": "31.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 6,
+    "row_label": "TraceVLA",
+    "column_header": "OverallPerformance",
+    "value": "47.7%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 6,
+    "row_label": "Octo-Base",
+    "column_header": "MoveNear",
+    "value": "3.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 6,
+    "row_label": "Octo-Base",
+    "column_header": "PickCokeCan",
+    "value": "1.3%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 6,
+    "row_label": "Octo-Base",
+    "column_header": "Open/Close Drawer",
+    "value": "1.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 6,
+    "row_label": "Octo-Base",
+    "column_header": "MoveNear",
+    "value": "4.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 6,
+    "row_label": "Octo-Base",
+    "column_header": "PickCokeCan",
+    "value": "17.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 6,
+    "row_label": "Octo-Base",
+    "column_header": "Open/Close Drawer",
+    "value": "22.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 6,
+    "row_label": "Octo-Base",
+    "column_header": "OverallPerformance",
+    "value": "8.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 6,
+    "row_label": "RT1-X",
+    "column_header": "MoveNear",
+    "value": "55.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 6,
+    "row_label": "RT1-X",
+    "column_header": "PickCokeCan",
+    "value": "52.8%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 6,
+    "row_label": "RT1-X",
+    "column_header": "Open/Close Drawer",
+    "value": "22.5%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 6,
+    "row_label": "RT1-X",
+    "column_header": "MoveNear",
+    "value": "34.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 6,
+    "row_label": "RT1-X",
+    "column_header": "PickCokeCan",
+    "value": "54.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "pick-and-place",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 6,
+    "row_label": "RT1-X",
+    "column_header": "Open/Close Drawer",
+    "value": "56.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "articulated-object-manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 6,
+    "row_label": "RT1-X",
+    "column_header": "OverallPerformance",
+    "value": "45.8%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   }
+  ]
+ },
+ {
+  "models": [
+   {
+    "quote": "An important hyperparameter of TraceVLA is the length of visual trace prompting N, which determines the length of the historical information provided in the visual prompt.",
+    "page": 9,
+    "name": "TraceVLA",
+    "aliases": [],
+    "description": "TraceVLA is a vision-language-action model that uses visual trace prompting to incorporate historical movement information.",
+    "is_vla": true
+   },
+   {
+    "quote": "OpenVLA enhanced this architecture by adopting an end-to-end approach that directly fine-tunes Vision-Language Models (VLMs) to generate robot actions, treating these actions as tokens within the language model vocabulary (Kim et al., 2024).",
+    "page": 10,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an end-to-end vision-language-action model that fine-tunes vision-language models to directly predict robot action tokens.",
+    "is_vla": true
+   },
+   {
+    "quote": "For instance, Octo trained a generalist robot policy by building on pretrained language embeddings and visual encoders, incorporating additional model components initialized from scratch and learning to compose them during training (Team et al., 2024).",
+    "page": 10,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot policy combining pretrained language embeddings, visual encoders, and newly initialized components.",
+    "is_vla": true
+   },
+   {
+    "quote": "Among them, RT-2 (Brohan et al., 2023) fine-tuned VLMs on both robotic trajectory data and Internet-scale vision-language data.",
+    "page": 10,
+    "name": "RT-2",
+    "aliases": [],
+    "description": "RT-2 is a vision-language-action model fine-tuned on robotic trajectory data and web-scale vision-language data.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-2-X (Collaboration et al., 2023a) trains a 55B-parameter VLA policy on the Open X-Embodiment dataset.",
+    "page": 10,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a 55-billion-parameter vision-language-action model trained on the Open X-Embodiment dataset.",
+    "is_vla": true
+   },
+   {
+    "quote": "LLARVA (Niu et al., 2024) generated both 2D visual traces in image coordinates and corresponding textual actions as outputs, with the former functioning as an auxiliary task.",
+    "page": 10,
+    "name": "LLARVA",
+    "aliases": [],
+    "description": "LLARVA is a vision-language-action model that outputs 2D visual traces as an auxiliary task alongside action tokens.",
+    "is_vla": true
+   },
+   {
+    "quote": "LLaRA (Li et al., 2024) generates multiple auxiliary datasets with complementary training objectives to provide additional supervision.",
+    "page": 10,
+    "name": "LLaRA",
+    "aliases": [],
+    "description": "LLaRA is a vision-language-action model trained with complementary auxiliary datasets and objectives.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "RT-2-X (Collaboration et al., 2023a) trains a 55B-parameter VLA policy on the Open X-Embodiment dataset.",
+    "page": 10,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a multi-robot dataset used to train large vision-language-action policies.",
+    "collection": [
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "RT-2-X (Collaboration et al., 2023a) trains a 55B-parameter VLA policy on the Open X-Embodiment dataset.",
+    "page": 10,
+    "model": "RT-2-X",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "In this section, we present real robot manipulation rollouts for both the OpenVLA and TraceVLA models.",
+    "page": 17,
+    "name": "TraceVLA",
+    "aliases": [],
+    "description": "TraceVLA is a vision-language-action model that incorporates visual trace prompting for robot manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "In this section, we present real robot manipulation rollouts for both the OpenVLA and TraceVLA models.",
+    "page": 17,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action model evaluated as a baseline.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Then we finetune both the OpenVLA model and the TraceVLA-7B model on the combined dataset from these four suites and report their multitask success rates on each suite in table 5.",
+    "page": 21,
+    "name": "TraceVLA",
+    "aliases": [
+     "TraceVLA-7B"
+    ],
+    "description": "TraceVLA is a vision-language-action model that uses visual trace prompting to guide robot manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Following OpenVLA, we preprocess the data by filtering out non-successful trajectories and removing all steps with actions that have near-zero norms and do not change the gripper’s status.",
+    "page": 21,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source generalist vision-language-action model evaluated as a baseline.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": [
+   {
+    "model": "TraceVLA",
+    "page": 21,
+    "row_label": "TraceVLAfinetuned",
+    "column_header": "LIBERO-Spatial",
+    "value": "84.6%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 21,
+    "row_label": "TraceVLAfinetuned",
+    "column_header": "LIBERO-Object",
+    "value": "85.2%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 21,
+    "row_label": "TraceVLAfinetuned",
+    "column_header": "LIBERO-Goal",
+    "value": "75.1%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 21,
+    "row_label": "TraceVLAfinetuned",
+    "column_header": "LIBERO-Long",
+    "value": "54.1%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 21,
+    "row_label": "TraceVLAfinetuned",
+    "column_header": "Average",
+    "value": "74.8%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 21,
+    "row_label": "OpenVLAfinetuned",
+    "column_header": "LIBERO-Spatial",
+    "value": "82.6%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 21,
+    "row_label": "OpenVLAfinetuned",
+    "column_header": "LIBERO-Object",
+    "value": "83.8%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 21,
+    "row_label": "OpenVLAfinetuned",
+    "column_header": "LIBERO-Goal",
+    "value": "70.4%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 21,
+    "row_label": "OpenVLAfinetuned",
+    "column_header": "LIBERO-Long",
+    "value": "45.7%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 21,
+    "row_label": "OpenVLAfinetuned",
+    "column_header": "Average",
+    "value": "70.6%",
+    "metric": "multitask success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   }
+  ]
+ }
+]

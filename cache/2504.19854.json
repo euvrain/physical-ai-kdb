@@ -1,0 +1,703 @@
+[
+ {
+  "models": [
+   {
+    "quote": "To address these challenges, we introduce the Neural Orchestrator for Robotic Autonomy, NORA, a 3B-parameter VLA model trained on the Open X-Embodiment dataset (Collaboration et al., 2023).",
+    "page": 2,
+    "name": "NORA",
+    "aliases": [
+     "Neural Orchestrator for Robotic Autonomy"
+    ],
+    "description": "NORA is a 3B-parameter vision-language-action model built on Qwen-2.5-VL-3B and trained on robot demonstrations from Open X-Embodiment.",
+    "is_vla": true
+   },
+   {
+    "quote": "OpenVLA (Kim et al., 2024) incorporates these action tokens into the language model’s vocabulary by overwriting the 256 least-used tokens in the LLaMA tokenizer, enabling next-token prediction over action sequences.",
+    "page": 4,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model that represents actions as discrete tokens incorporated into a language model vocabulary.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "To address these challenges, we introduce the Neural Orchestrator for Robotic Autonomy, NORA, a 3B-parameter VLA model trained on the Open X-Embodiment dataset (Collaboration et al., 2023).",
+    "page": 2,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OpenX-Embodiment"
+    ],
+    "description": "Open X-Embodiment is a large multi-robot demonstration dataset used to train vision-language-action models.",
+    "collection": [
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "To address these challenges, we introduce the Neural Orchestrator for Robotic Autonomy, NORA, a 3B-parameter VLA model trained on the Open X-Embodiment dataset (Collaboration et al., 2023).",
+    "page": 2,
+    "model": "NORA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Tothisend,wetrainNORAontheOpenX-Embodiment(Collaborationetal.,2023)(OXE) dataset,comprisingtrajectoriesfromdifferentrobotsperformingawiderangeoftasks,includingsubsetslike BridgeV2(Walkeetal.,2023),DROID(Khazatskyetal.,2024).",
+    "page": 5,
+    "name": "NORA",
+    "aliases": [],
+    "description": "NORA is a generalist vision-language-action foundation model for robotic control.",
+    "is_vla": true
+   },
+   {
+    "quote": "Motivatedbythesefindings,wetraineda variantofNORA,calledNORA-LONG,whichusesanactionchunksizeof5.",
+    "page": 5,
+    "name": "NORA-LONG",
+    "aliases": [],
+    "description": "NORA-LONG is a variant of NORA that predicts an action chunk of 5 steps from a given state.",
+    "is_vla": true
+   },
+   {
+    "quote": "ItispretrainedontheOpen-X-Embodimentdataset(Collaborationetal.,2023), whichcomprises970kreal-worldrobotdemonstrations.",
+    "page": 7,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model pretrained on the Open X-Embodiment dataset.",
+    "is_vla": true
+   },
+   {
+    "quote": "SpatialVLA (Qu et al., 2025): A VLA model focused on spatial understanding for robot manipulation, incorporating3Dinformationsuchasspatialmovement.",
+    "page": 7,
+    "name": "SpatialVLA",
+    "aliases": [],
+    "description": "SpatialVLA is a vision-language-action model designed for spatial understanding and 3D spatial movement in robot manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "TraceVLA (Zheng et al., 2024): A VLA model enhancing spatial-temporal reasoning via visual trace prompting.",
+    "page": 7,
+    "name": "TraceVLA",
+    "aliases": [],
+    "description": "TraceVLA is a vision-language-action model that incorporates visual trace prompting for spatial-temporal reasoning.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-1(Brohanetal.,2023c): AscalableRoboticsTransformermodeldesignedtotransferknowledgefrom largetask-agnosticdatasets.",
+    "page": 7,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a robotics transformer model trained on diverse task-agnostic robot datasets.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Tothisend,wetrainNORAontheOpenX-Embodiment(Collaborationetal.,2023)(OXE) dataset,comprisingtrajectoriesfromdifferentrobotsperformingawiderangeoftasks,includingsubsetslike BridgeV2(Walkeetal.,2023),DROID(Khazatskyetal.,2024).",
+    "page": 5,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE",
+     "Open-X-Embodiment"
+    ],
+    "description": "Open X-Embodiment contains robot trajectories across diverse robots and manipulation tasks.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "Tothisend,wetrainNORAontheOpenX-Embodiment(Collaborationetal.,2023)(OXE) dataset,comprisingtrajectoriesfromdifferentrobotsperformingawiderangeoftasks,includingsubsetslike BridgeV2(Walkeetal.,2023),DROID(Khazatskyetal.,2024).",
+    "page": 5,
+    "model": "NORA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "Wepretrained NORA-LONGfor900kstepsonthesamepretrainingdatasetasNORA.",
+    "page": 5,
+    "model": "NORA-LONG",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "ItispretrainedontheOpen-X-Embodimentdataset(Collaborationetal.,2023), whichcomprises970kreal-worldrobotdemonstrations.",
+    "page": 7,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Firstly,NORA-fine-tunedareobtainedbyfine-tuningthepretrainedNORAontheLIBEROtrainingdataset.",
+    "page": 9,
+    "name": "NORA",
+    "aliases": [
+     "NORA-fine-tuned"
+    ],
+    "description": "NORA is a vision-language-action model evaluated with and without action chunking on manipulation tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "Thefine-tuningobjectiveofNORA-LONG islong-horizonplanning,predictingthenextfiveactionsateachstep,insteadofonlythenextactionforNORA-fine-tuned.",
+    "page": 9,
+    "name": "NORA-Long",
+    "aliases": [
+     "NORA-Long-fine-tuned",
+     "NORA-LONG"
+    ],
+    "description": "NORA-Long is a variant of NORA fine-tuned for long-horizon planning by predicting multiple actions per step.",
+    "is_vla": true
+   },
+   {
+    "quote": "OpenVLA(Kimetal.,2024)improvesmodelaccessibilityandreproducibilitybytraininganopen-source7B-parameterVLAonover970kreal-worldrobotdemonstrations,usingamodularcombinationofpretrainedvisualencodersandlanguagemodels.",
+    "page": 12,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source 7B-parameter vision-language-action model trained on real-world robot demonstrations.",
+    "is_vla": true
+   },
+   {
+    "quote": "Toenhancespatialreasoningcapabilities,SpatialVLA(Quetal.,2025)introducesEgo3Dpositionencodingandadaptiveactiongridstoencode3Dspatialinformation,allowinggeneralistpoliciestobetterreasonaboutobjectlocationsandaffordancesacrossdifferentrobotsandtasks.",
+    "page": 12,
+    "name": "SpatialVLA",
+    "aliases": [],
+    "description": "SpatialVLA is a vision-language-action model that uses 3D spatial encodings to improve spatial reasoning and manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table2: Experimentalresults(%successrate)ofNORAandbaselinesonLIBEROSimulationBenchmark.",
+    "page": 9,
+    "name": "TraceVLA",
+    "aliases": [],
+    "description": "TraceVLA is a baseline vision-language-action model evaluated on the LIBERO benchmark.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-2-X(Collaborationetal.,2023)furtherextendsthisparadigmbyscalingthemodelto55BparametersandtrainingitonthelargeanddiverseOpenX-Embodimentdataset.",
+    "page": 11,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a 55B parameter vision-language-action model trained on the Open X-Embodiment dataset.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "RT-2-X(Collaborationetal.,2023)furtherextendsthisparadigmbyscalingthemodelto55BparametersandtrainingitonthelargeanddiverseOpenX-Embodimentdataset.",
+    "page": 11,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a large and diverse multi-robot dataset used to train generalist robot policies.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "RT-2-X(Collaborationetal.,2023)furtherextendsthisparadigmbyscalingthemodelto55BparametersandtrainingitonthelargeanddiverseOpenX-Embodimentdataset.",
+    "page": 11,
+    "model": "RT-2-X",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": [
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "OpenVLA fine-tuned∗",
+    "column_header": "LIBERO-Spatial",
+    "value": "84.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "OpenVLA fine-tuned∗",
+    "column_header": "LIBERO-Object",
+    "value": "88.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "OpenVLA fine-tuned∗",
+    "column_header": "LIBERO-Goal",
+    "value": "79.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "OpenVLA fine-tuned∗",
+    "column_header": "LIBERO-Long",
+    "value": "53.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "OpenVLA fine-tuned∗",
+    "column_header": "Average",
+    "value": "76.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "TraceVLA fine-tuned∗",
+    "column_header": "LIBERO-Spatial",
+    "value": "84.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "TraceVLA fine-tuned∗",
+    "column_header": "LIBERO-Object",
+    "value": "85.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "TraceVLA fine-tuned∗",
+    "column_header": "LIBERO-Goal",
+    "value": "75.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "TraceVLA fine-tuned∗",
+    "column_header": "LIBERO-Long",
+    "value": "54.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA (fine-tuned)",
+    "page": 9,
+    "row_label": "TraceVLA fine-tuned∗",
+    "column_header": "Average",
+    "value": "74.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned(Ours)",
+    "column_header": "LIBERO-Spatial",
+    "value": "85.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned(Ours)",
+    "column_header": "LIBERO-Object",
+    "value": "87.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned(Ours)",
+    "column_header": "LIBERO-Goal",
+    "value": "77",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned(Ours)",
+    "column_header": "LIBERO-Long",
+    "value": "45",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned(Ours)",
+    "column_header": "Average",
+    "value": "73.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "SpatialVLA fine-tuned-AC∗",
+    "column_header": "LIBERO-Spatial",
+    "value": "88.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "SpatialVLA fine-tuned-AC∗",
+    "column_header": "LIBERO-Object",
+    "value": "89.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "SpatialVLA fine-tuned-AC∗",
+    "column_header": "LIBERO-Goal",
+    "value": "78.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "SpatialVLA fine-tuned-AC∗",
+    "column_header": "LIBERO-Long",
+    "value": "55.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "SpatialVLA fine-tuned-AC∗",
+    "column_header": "Average",
+    "value": "78.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned-AC(Ours)",
+    "column_header": "LIBERO-Spatial",
+    "value": "85.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned-AC(Ours)",
+    "column_header": "LIBERO-Object",
+    "value": "89.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned-AC(Ours)",
+    "column_header": "LIBERO-Goal",
+    "value": "80",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned-AC(Ours)",
+    "column_header": "LIBERO-Long",
+    "value": "63",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA (fine-tuned with action chunking)",
+    "page": 9,
+    "row_label": "NORA-fine-tuned-AC(Ours)",
+    "column_header": "Average",
+    "value": "79.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA-Long (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-Long-fine-tuned(Ours)",
+    "column_header": "LIBERO-Spatial",
+    "value": "92.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA-Long (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-Long-fine-tuned(Ours)",
+    "column_header": "LIBERO-Object",
+    "value": "95.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA-Long (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-Long-fine-tuned(Ours)",
+    "column_header": "LIBERO-Goal",
+    "value": "89.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA-Long (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-Long-fine-tuned(Ours)",
+    "column_header": "LIBERO-Long",
+    "value": "74.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "NORA-Long (fine-tuned)",
+    "page": 9,
+    "row_label": "NORA-Long-fine-tuned(Ours)",
+    "column_header": "Average",
+    "value": "87.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   }
+  ]
+ },
+ {
+  "models": [
+   {
+    "quote": "Inparallel,π\n0\n(Blacketal.,2024)proposesaflow-matchingframeworkatopapretrainedvision-language\nmodel,enablingittoinheritsemanticgroundingwhilesupportinggeneralrobotcontrolacrosssingle-arm,\ndual-arm,andmobileplatforms.",
+    "page": 13,
+    "name": "π0",
+    "aliases": [
+     "pi0",
+     "pi-zero"
+    ],
+    "description": "π0 is a vision-language-action flow model designed for general robot control across various robotic platforms.",
+    "is_vla": true
+   },
+   {
+    "quote": "CoT-VLA(Zhaoetal.,2025)introducesvisualchain-\nof-thoughtreasoningbyautoregressivelygeneratingfuturevisualgoalsbeforeproducingactionsequences\ntoachievethem.",
+    "page": 13,
+    "name": "CoT-VLA",
+    "aliases": [],
+    "description": "CoT-VLA is a vision-language-action model that uses visual chain-of-thought reasoning by generating intermediate visual goals before producing actions.",
+    "is_vla": true
+   },
+   {
+    "quote": "WeintroduceNORA,a3B-parameterVisual-Language-Action(VLA)modeldesignedtooptimizerobotic\ntaskexecutionbyreducingcomputationaloverheadandimprovingefficiency.",
+    "page": 13,
+    "name": "NORA",
+    "aliases": [],
+    "description": "NORA is a 3B-parameter vision-language-action model built on Qwen-2.5-VL-3B to optimize task execution efficiency.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "NORAistrainedontheOpen\nX-Embodimentdataset,whichincorporatesdiverseroboticembodimentsandtasks.",
+    "page": 13,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a dataset containing robot trajectories across diverse embodiments and manipulation tasks.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "NORAistrainedontheOpen\nX-Embodimentdataset,whichincorporatesdiverseroboticembodimentsandtasks.",
+    "page": 13,
+    "model": "NORA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ }
+]

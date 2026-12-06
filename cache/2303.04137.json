@@ -1,0 +1,143 @@
+[
+ {
+  "models": [
+   {
+    "quote": "This paper introduces Diffusion Policy, a new way of generating robot behavior by representing a robot’s visuomotor policy as a conditional denoising diffusion process.",
+    "page": 1,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy represents a robot visuomotor policy as a conditional denoising diffusion process to generate action trajectories.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We systematically evaluate Diffusion Policy on 15 tasks from 4 benchmarks Florence et al. (2021); Gupta et al. (2019); Mandlekar et al. (2021); Shafiullah et al. (2022).",
+    "page": 6,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is a robot policy representation that formulates visuomotor policy learning as a conditional denoising diffusion process.",
+    "is_vla": false
+   },
+   {
+    "quote": "In contrast, IBC Florence et al. (2021) is prone to training instability.",
+    "page": 8,
+    "name": "IBC",
+    "aliases": [
+     "Implicit Behavioral Cloning"
+    ],
+    "description": "Implicit Behavioral Cloning represents policies using energy-based models and InfoNCE loss.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Proposed in Relay Policy Learning Gupta et al. (2019), the Franka Kitchen environment contains 7 objects for interaction and comes with a human demonstration dataset of 566 demonstrations, each completing 4 tasks in arbitrary order.",
+    "page": 7,
+    "name": "Franka Kitchen",
+    "aliases": [],
+    "description": "The Franka Kitchen dataset contains 566 human demonstrations of interacting with kitchen objects in arbitrary order across multiple long-horizon tasks.",
+    "collection": [
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "long-horizon-manipulation",
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Diffusion Policy performed close to human level with 95% success rate and 0.8 v.s. 0.84 average IoU, compared with the 0% and 20% success rate of best-performing IBC and LSTM-GMM variants.",
+    "page": 9,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is a robot policy that generates actions via a conditional diffusion process.",
+    "is_vla": false
+   },
+   {
+    "quote": "LSTM-GMM got stuck near the T block in 8 out of 20 evaluations (3rd row), while IBC prematurely left the T block in 6 out of 20 evaluations (4th row).",
+    "page": 9,
+    "name": "IBC",
+    "aliases": [],
+    "description": "Implicit Behavioral Cloning is an implicit policy baseline that models action distributions using energy-based models.",
+    "is_vla": false
+   },
+   {
+    "quote": "For 20 in-distribution initial conditions, the LSTM-GMM policy never aligns properly with respect to the mug, and fails to grasp in all trials.",
+    "page": 10,
+    "name": "LSTM-GMM",
+    "aliases": [],
+    "description": "LSTM-GMM is a baseline behavior cloning policy that combines an LSTM network with a Gaussian mixture model action distribution.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Through a comprehensive evaluation of 15 tasks in simulation and the real world, we demonstrate that diffusion-based visuomotor policies consistently and definitively outperform existing methods while also being stable and easy to train.",
+    "page": 13,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is a visuomotor robot policy that generates action sequences through a denoising diffusion process.",
+    "is_vla": false
+   },
+   {
+    "quote": "We found Diffusion Policy to outperform LSTM-GMM Mandlekar et al. (2021) at every training dataset size, as shown in Fig. 15.",
+    "page": 16,
+    "name": "LSTM-GMM",
+    "aliases": [],
+    "description": "LSTM-GMM is a baseline behavior cloning policy that parameterizes action distributions with Gaussian mixture models.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "The difficulty of training and checkpoint selection for IBC is demonstrated in main text Fig. 7.",
+    "page": 17,
+    "name": "IBC",
+    "aliases": [],
+    "description": "Implicit Behavioral Cloning is evaluated as a baseline method in the study.",
+    "is_vla": false
+   },
+   {
+    "quote": "BothDiffusionPolicyandLSTM-GMM aretrainedfor1000epochs.",
+    "page": 17,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an imitation learning model trained for 1000 epochs on the real-world evaluation tasks.",
+    "is_vla": false
+   },
+   {
+    "quote": "BothDiffusionPolicyandLSTM-GMM aretrainedfor1000epochs.",
+    "page": 17,
+    "name": "LSTM-GMM",
+    "aliases": [],
+    "description": "LSTM-GMM is a baseline policy trained for 1000 epochs.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "models": [
+   {
+    "quote": "Additionally, we open-source policy inference code for real-to-sim evaluation of common generalist robot policies (RT-1 [6], RT-1-X [11], and Octo [50]), and we provide detailed guides for evaluating new policies and creating new evaluation environments.",
+    "page": 2,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a generalist robot policy whose inference code is open-sourced for real-to-sim evaluation in SIMPLER.",
+    "is_vla": true
+   },
+   {
+    "quote": "For both setups, we perform extensive paired sim-and-real evaluations for multiple open-source manipulation policies such as RT-1-X [11] and Octo [50], and we demonstrate strong correlation between policy performance as assessed by SIMPLER and the corresponding real environments (Fig. 1, right).",
+    "page": 2,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT-1-X is an open-source manipulation policy evaluated across paired simulation and real-world setups.",
+    "is_vla": true
+   },
+   {
+    "quote": "For both setups, we perform extensive paired sim-and-real evaluations for multiple open-source manipulation policies such as RT-1-X [11] and Octo [50], and we demonstrate strong correlation between policy performance as assessed by SIMPLER and the corresponding real environments (Fig. 1, right).",
+    "page": 2,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is an open-source generalist robot manipulation policy evaluated in SIMPLER simulated environments.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Using these techniques, we create SIMPLER (Simulated Manipulation Policy Evaluation for Real Robot Setups), a suite of simulated evaluation environments for commonly used real-world robot manipulation environments, namely the RT-1 [6] and the Bridge-V2 [66] evaluation setups (Fig. 2).",
+    "page": 2,
+    "name": "BridgeData V2",
+    "aliases": [
+     "Bridge-V2"
+    ],
+    "description": "BridgeData V2 provides a real-world robot manipulation setup for which SIMPLER creates simulated evaluation environments.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We use popular open-source generalist robot policies: RT-1-X [11] and Octo [50] (Octo-Base and Octo-Small).",
+    "page": 7,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT-1-X is an open-source generalist robot policy evaluated in SIMPLER environments.",
+    "is_vla": true
+   },
+   {
+    "quote": "We use popular open-source generalist robot policies: RT-1-X [11] and Octo [50] (Octo-Base and Octo-Small).",
+    "page": 7,
+    "name": "Octo-Base",
+    "aliases": [],
+    "description": "Octo-Base is a base variant of the open-source Octo generalist robot policy.",
+    "is_vla": true
+   },
+   {
+    "quote": "We use popular open-source generalist robot policies: RT-1-X [11] and Octo [50] (Octo-Base and Octo-Small).",
+    "page": 7,
+    "name": "Octo-Small",
+    "aliases": [],
+    "description": "Octo-Small is a smaller variant of the open-source Octo generalist robot policy.",
+    "is_vla": true
+   },
+   {
+    "quote": "For evaluations in the Google Robot environments, we additionally use a number of RT-1 [6] checkpoints at various stages of training: RT-1 trained to convergence (RT-1 (Converged)), RT-1 at 15% of training steps (RT-1 (15%)), and RT-1 at the beginning of training (RT-1 (Begin)).",
+    "page": 7,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a robot policy evaluated at multiple training checkpoints in Google Robot environments.",
+    "is_vla": true
+   },
+   {
+    "quote": "We also report results on RT-2-X [5].",
+    "page": 7,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a generalist vision-language-action policy evaluated on Google Robot manipulation tasks.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "The real-world evaluations support the simulated results: Octo-Base is more sensitive to changes in arm texture than RT-1-X.",
+    "page": 9,
+    "name": "Octo-Base",
+    "aliases": [],
+    "description": "Octo-Base is a robot policy evaluated for sensitivity to visual distribution shifts such as arm texture changes.",
+    "is_vla": true
+   },
+   {
+    "quote": "The real-world evaluations support the simulated results: Octo-Base is more sensitive to changes in arm texture than RT-1-X.",
+    "page": 9,
+    "name": "RT-1-X",
+    "aliases": [
+     "RT-1-X"
+    ],
+    "description": "RT-1-X is a robot policy evaluated for robustness against distribution shifts.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "For our “Visual Matching” simulation evaluation setup, the number of trials is multiplied by the number of tuned robot arm colors for the Google Robot evaluation setup, along with the number of seeds for the Octo policies.",
+    "page": 16,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo policies are evaluated using multiple random seeds in the visual matching simulation evaluation setup.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "To this end, we conduct an experiment where we train RT-1 only with the “pick coke can” demonstrations and evaluate its real and simulation performance.",
+    "page": 20,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a multi-task robot manipulation policy evaluated in both real-world and simulated environments.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Previously in the main paper, we focused our simulated evaluation on policies trained on multi-task datasets, such as the Google Robot RT-1 dataset and the Open-X-Embodiment dataset, which contain ≥80k demonstrations.",
+    "page": 20,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "Open-X-Embodiment",
+     "Open X-Embodiment dataset"
+    ],
+    "description": "Open-X-Embodiment is a multi-task dataset containing at least 80k robot demonstrations used to train policies.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

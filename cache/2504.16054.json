@@ -1,0 +1,126 @@
+[
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "The π 0.5 architecture can flexibly represent both action chunk distributions and tokenized text outputs, with the latter used both for co-training tasks (e.g., question-answering) and for outputting high-level subtask predictions during hierarchical inference.",
+    "page": 5,
+    "name": "π0.5",
+    "aliases": [
+     "pi0.5",
+     "π_0.5",
+     "pi_0.5"
+    ],
+    "description": "π0.5 is a vision-language-action model capable of hierarchical inference by predicting text subtasks and continuous action chunks via an action expert.",
+    "is_vla": true
+   },
+   {
+    "quote": "Following π 0 [8], we linearly project action tokens xa i into the transformer embedding space and use separate expert weights in the transformer to process the action tokens.",
+    "page": 5,
+    "name": "π0",
+    "aliases": [
+     "pi0",
+     "π_0",
+     "pi_0"
+    ],
+    "description": "π0 is a vision-language-action model that uses dedicated action expert weights within a transformer architecture to process action tokens.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We also include the open-source OXE dataset [15].",
+    "page": 6,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is an open-source cross-embodiment robot dataset included in the pre-training data mixture.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We also include the open-source OXE dataset [15].",
+    "page": 6,
+    "model": "π0.5",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "To study Question (3), we compare our full π 0.5 model to other training mixtures to study the importance of each mixture component, again using end-to-end task performance in the mock homes and the language following evaluation described in Section V-B.",
+    "page": 9,
+    "name": "π0.5",
+    "aliases": [
+     "pi0.5",
+     "pi_0.5"
+    ],
+    "description": "π0.5 is a vision-language-action model co-trained on diverse robot and web data sources to enable generalizable mobile manipulation in unseen environments.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "The π0.5 model builds upon π0 and adopts the PaliGemma VLM [5] as the backbone for visual-language understanding as well as an “action expert” for fast action generation.",
+    "page": 19,
+    "name": "π0.5",
+    "aliases": [
+     "pi0.5",
+     "π_0.5"
+    ],
+    "description": "π0.5 is a vision-language-action model combining a PaliGemma VLM backbone with a flow-matching action expert transformer.",
+    "is_vla": true
+   },
+   {
+    "quote": "The dimensions of the two transformers are the same as π0: {width=2048, depth=18, mlp dim=16,384, num heads=18, num kv heads=1, head dim=256} for the 2B VLM initialized from PaliGemma weights, and the same except for {width=1024,mlp dim=4096} for the action expert with 300M parameters.",
+    "page": 19,
+    "name": "π0",
+    "aliases": [
+     "pi0",
+     "pi-zero"
+    ],
+    "description": "π0 is a vision-language-action model comprising a 2B PaliGemma VLM and a 300M parameter action expert.",
+    "is_vla": true
+   },
+   {
+    "quote": "We find that π0.5 follows language at a slightly higher rate than π0-FAST+Flow, and a much higher rate than π0, indicating the importance of discrete token training on language following abilities.",
+    "page": 18,
+    "name": "π0-FAST+Flow",
+    "aliases": [
+     "pi0-FAST+Flow"
+    ],
+    "description": "π0-FAST+Flow is a model variant evaluated on language following.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

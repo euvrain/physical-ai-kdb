@@ -1,0 +1,1277 @@
+[
+ {
+  "models": [
+   {
+    "quote": "Dita only takes language instructions and third-person camera images as input.",
+    "page": 3,
+    "name": "Dita",
+    "aliases": [],
+    "description": "Dita is a diffusion transformer policy that uses third-person camera images and language instructions as input.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "To evaluate the proposed Dita policy, we select the OXE datasets [32, 54] for model pretraining.",
+    "page": 4,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE",
+     "OXE datasets"
+    ],
+    "description": "OXE is a multi-robot dataset used for generalist policy pretraining.",
+    "collection": [
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "To evaluate the proposed Dita policy, we select the OXE datasets [32, 54] for model pretraining.",
+    "page": 4,
+    "model": "Dita",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We present Dita, an architecture for generalist robot learning that leverages a Transformer-based diffusion model to denoise continuous action sequences through an in-context conditioning mechanism.",
+    "page": 8,
+    "name": "Dita",
+    "aliases": [
+     "Dita(Ours)",
+     "Ours"
+    ],
+    "description": "Dita is a vision-language-action model scaling Diffusion Transformers with in-context conditioning for robot manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table 2. Comparison with Diffusion Policy (denoted as DP*, training from scratch) [17], Octo [72], and OpenVLA [32] on LIBERO [40].",
+    "page": 5,
+    "name": "Dita (with wrist camera)",
+    "aliases": [
+     "Ditaw/wrist"
+    ],
+    "description": "Dita with wrist camera input is a variant of Dita that incorporates an additional wrist-mounted camera view.",
+    "is_vla": true
+   },
+   {
+    "quote": "In this section, we compare our approach with leading generalist policies, including RT-1-X [8, 54], Octo [72], and OpenVLA [32], under both match and variant scenarios.",
+    "page": 5,
+    "name": "OpenVLA",
+    "aliases": [
+     "OpenVLA-7B",
+     "OpenVLA[32]"
+    ],
+    "description": "OpenVLA is an open-source 7B vision-language-action model.",
+    "is_vla": true
+   },
+   {
+    "quote": "In this section, we compare our approach with leading generalist policies, including RT-1-X [8, 54], Octo [72], and OpenVLA [32], under both match and variant scenarios.",
+    "page": 5,
+    "name": "Octo",
+    "aliases": [
+     "Octo-Base",
+     "Octo[72]"
+    ],
+    "description": "Octo is a generalist robot policy pretrained on diverse robot manipulation datasets.",
+    "is_vla": true
+   },
+   {
+    "quote": "In this section, we compare our approach with leading generalist policies, including RT-1-X [8, 54], Octo [72], and OpenVLA [32], under both match and variant scenarios.",
+    "page": 5,
+    "name": "RT-1-X",
+    "aliases": [
+     "RT-1-X[8]"
+    ],
+    "description": "RT-1-X is a generalist vision-language-action policy trained across multiple embodiments.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table 2. Comparison with Diffusion Policy (denoted as DP*, training from scratch) [17], Octo [72], and OpenVLA [32] on LIBERO [40].",
+    "page": 5,
+    "name": "Diffusion Policy",
+    "aliases": [
+     "DP*[17]"
+    ],
+    "description": "Diffusion Policy is a continuous robot policy baseline trained using diffusion models.",
+    "is_vla": false
+   },
+   {
+    "quote": "Table 3. The comparisons with state-of-the-art approaches on Calvin (ABC→D) with the metrics of success rate and average success length.",
+    "page": 6,
+    "name": "RoboFlamingo",
+    "aliases": [
+     "RoboFlamingo[36]"
+    ],
+    "description": "RoboFlamingo is a vision-language policy evaluated on the CALVIN benchmark.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table 3. The comparisons with state-of-the-art approaches on Calvin (ABC→D) with the metrics of success rate and average success length.",
+    "page": 6,
+    "name": "GR-1",
+    "aliases": [
+     "GR-1[78]"
+    ],
+    "description": "GR-1 is an embodied generalist robot model evaluated on CALVIN.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table 3. The comparisons with state-of-the-art approaches on Calvin (ABC→D) with the metrics of success rate and average success length.",
+    "page": 6,
+    "name": "3D Diffuser Actor",
+    "aliases": [
+     "3DDiffuser[30]"
+    ],
+    "description": "3D Diffuser Actor is a 3D robot manipulation model evaluated on CALVIN.",
+    "is_vla": false
+   },
+   {
+    "quote": "Table 3. The comparisons with state-of-the-art approaches on Calvin (ABC→D) with the metrics of success rate and average success length.",
+    "page": 6,
+    "name": "GR-MG",
+    "aliases": [
+     "GR-MG[34]"
+    ],
+    "description": "GR-MG is a vision-language manipulation policy evaluated on CALVIN.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table 3. The comparisons with state-of-the-art approaches on Calvin (ABC→D) with the metrics of success rate and average success length.",
+    "page": 6,
+    "name": "SuSIE",
+    "aliases": [
+     "SuSIE[4]"
+    ],
+    "description": "SuSIE is a diffusion-based subtask policy model evaluated on CALVIN.",
+    "is_vla": false
+   },
+   {
+    "quote": "Table 3. The comparisons with state-of-the-art approaches on Calvin (ABC→D) with the metrics of success rate and average success length.",
+    "page": 6,
+    "name": "GHIL-Glue",
+    "aliases": [
+     "GHIL-Glue[4,24]"
+    ],
+    "description": "GHIL-Glue is a generative hierarchical manipulation policy evaluated on CALVIN.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We directly use the model pretrained on OXE datasets to evaluate 10-shot finetuning generalization for real-robot experiments.",
+    "page": 7,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a cross-embodiment dataset used for pretraining generalist robot policies.",
+    "collection": [
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We directly use the model pretrained on OXE datasets to evaluate 10-shot finetuning generalization for real-robot experiments.",
+    "page": 7,
+    "model": "Dita",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": [
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DP*[17]",
+    "column_header": "SPATIAL",
+    "value": "78.3%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DP*[17]",
+    "column_header": "OBJECT",
+    "value": "92.5%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DP*[17]",
+    "column_header": "GOAL",
+    "value": "68.3%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DP*[17]",
+    "column_header": "LONG",
+    "value": "50.5%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DP*[17]",
+    "column_header": "Averge",
+    "value": "72.4%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 5,
+    "row_label": "Octo[72]",
+    "column_header": "SPATIAL",
+    "value": "78.9%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 5,
+    "row_label": "Octo[72]",
+    "column_header": "OBJECT",
+    "value": "85.7%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 5,
+    "row_label": "Octo[72]",
+    "column_header": "GOAL",
+    "value": "84.6%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 5,
+    "row_label": "Octo[72]",
+    "column_header": "LONG",
+    "value": "51.1%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 5,
+    "row_label": "Octo[72]",
+    "column_header": "Averge",
+    "value": "75.1%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 5,
+    "row_label": "OpenVLA[32]",
+    "column_header": "SPATIAL",
+    "value": "84.9%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 5,
+    "row_label": "OpenVLA[32]",
+    "column_header": "OBJECT",
+    "value": "88.4%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 5,
+    "row_label": "OpenVLA[32]",
+    "column_header": "GOAL",
+    "value": "79.2%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 5,
+    "row_label": "OpenVLA[32]",
+    "column_header": "LONG",
+    "value": "53.7%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 5,
+    "row_label": "OpenVLA[32]",
+    "column_header": "Averge",
+    "value": "76.5%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita",
+    "page": 5,
+    "row_label": "Dita(Ours)",
+    "column_header": "SPATIAL",
+    "value": "84.2%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita",
+    "page": 5,
+    "row_label": "Dita(Ours)",
+    "column_header": "OBJECT",
+    "value": "96.3%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita",
+    "page": 5,
+    "row_label": "Dita(Ours)",
+    "column_header": "GOAL",
+    "value": "85.4%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita",
+    "page": 5,
+    "row_label": "Dita(Ours)",
+    "column_header": "LONG",
+    "value": "63.8%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita",
+    "page": 5,
+    "row_label": "Dita(Ours)",
+    "column_header": "Averge",
+    "value": "82.4%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita (with wrist camera)",
+    "page": 5,
+    "row_label": "Ditaw/wrist",
+    "column_header": "SPATIAL",
+    "value": "97.4%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita (with wrist camera)",
+    "page": 5,
+    "row_label": "Ditaw/wrist",
+    "column_header": "OBJECT",
+    "value": "94.8%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita (with wrist camera)",
+    "page": 5,
+    "row_label": "Ditaw/wrist",
+    "column_header": "GOAL",
+    "value": "93.2%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita (with wrist camera)",
+    "page": 5,
+    "row_label": "Ditaw/wrist",
+    "column_header": "LONG",
+    "value": "83.6%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita (with wrist camera)",
+    "page": 5,
+    "row_label": "Ditaw/wrist",
+    "column_header": "Averge",
+    "value": "92.3%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RoboFlamingo",
+    "page": 6,
+    "row_label": "RoboFlamingo[36]",
+    "column_header": "1",
+    "value": "82.4%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "RoboFlamingo",
+    "page": 6,
+    "row_label": "RoboFlamingo[36]",
+    "column_header": "2",
+    "value": "61.9%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "RoboFlamingo",
+    "page": 6,
+    "row_label": "RoboFlamingo[36]",
+    "column_header": "3",
+    "value": "46.6%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "RoboFlamingo",
+    "page": 6,
+    "row_label": "RoboFlamingo[36]",
+    "column_header": "4",
+    "value": "33.1%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "RoboFlamingo",
+    "page": 6,
+    "row_label": "RoboFlamingo[36]",
+    "column_header": "5",
+    "value": "23.5%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "RoboFlamingo",
+    "page": 6,
+    "row_label": "RoboFlamingo[36]",
+    "column_header": "Avg.Len.",
+    "value": "2.47",
+    "metric": "average length",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-1",
+    "page": 6,
+    "row_label": "GR-1[78]",
+    "column_header": "1",
+    "value": "85.4%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-1",
+    "page": 6,
+    "row_label": "GR-1[78]",
+    "column_header": "2",
+    "value": "71.2%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-1",
+    "page": 6,
+    "row_label": "GR-1[78]",
+    "column_header": "3",
+    "value": "59.6%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-1",
+    "page": 6,
+    "row_label": "GR-1[78]",
+    "column_header": "4",
+    "value": "49.7%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-1",
+    "page": 6,
+    "row_label": "GR-1[78]",
+    "column_header": "5",
+    "value": "40.1%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-1",
+    "page": 6,
+    "row_label": "GR-1[78]",
+    "column_header": "Avg.Len.",
+    "value": "3.06",
+    "metric": "average length",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "3D Diffuser Actor",
+    "page": 6,
+    "row_label": "3DDiffuser[30]",
+    "column_header": "1",
+    "value": "92.2%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "3D Diffuser Actor",
+    "page": 6,
+    "row_label": "3DDiffuser[30]",
+    "column_header": "2",
+    "value": "78.7%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "3D Diffuser Actor",
+    "page": 6,
+    "row_label": "3DDiffuser[30]",
+    "column_header": "3",
+    "value": "63.9%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "3D Diffuser Actor",
+    "page": 6,
+    "row_label": "3DDiffuser[30]",
+    "column_header": "4",
+    "value": "51.2%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "3D Diffuser Actor",
+    "page": 6,
+    "row_label": "3DDiffuser[30]",
+    "column_header": "5",
+    "value": "41.2%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "3D Diffuser Actor",
+    "page": 6,
+    "row_label": "3DDiffuser[30]",
+    "column_header": "Avg.Len.",
+    "value": "3.27",
+    "metric": "average length",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-MG",
+    "page": 6,
+    "row_label": "GR-MG[34]",
+    "column_header": "1",
+    "value": "96.8%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-MG",
+    "page": 6,
+    "row_label": "GR-MG[34]",
+    "column_header": "2",
+    "value": "89.3%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-MG",
+    "page": 6,
+    "row_label": "GR-MG[34]",
+    "column_header": "3",
+    "value": "81.5%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-MG",
+    "page": 6,
+    "row_label": "GR-MG[34]",
+    "column_header": "4",
+    "value": "72.7%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-MG",
+    "page": 6,
+    "row_label": "GR-MG[34]",
+    "column_header": "5",
+    "value": "64.4%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GR-MG",
+    "page": 6,
+    "row_label": "GR-MG[34]",
+    "column_header": "Avg.Len.",
+    "value": "4.04",
+    "metric": "average length",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "SuSIE",
+    "page": 6,
+    "row_label": "SuSIE[4]",
+    "column_header": "1",
+    "value": "87.0%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "SuSIE",
+    "page": 6,
+    "row_label": "SuSIE[4]",
+    "column_header": "2",
+    "value": "69.0%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "SuSIE",
+    "page": 6,
+    "row_label": "SuSIE[4]",
+    "column_header": "3",
+    "value": "49.0%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "SuSIE",
+    "page": 6,
+    "row_label": "SuSIE[4]",
+    "column_header": "4",
+    "value": "38.0%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "SuSIE",
+    "page": 6,
+    "row_label": "SuSIE[4]",
+    "column_header": "5",
+    "value": "26.0%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "SuSIE",
+    "page": 6,
+    "row_label": "SuSIE[4]",
+    "column_header": "Avg.Len.",
+    "value": "2.69",
+    "metric": "average length",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GHIL-Glue",
+    "page": 6,
+    "row_label": "GHIL-Glue[4,24]",
+    "column_header": "1",
+    "value": "95.2%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GHIL-Glue",
+    "page": 6,
+    "row_label": "GHIL-Glue[4,24]",
+    "column_header": "2",
+    "value": "88.5%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GHIL-Glue",
+    "page": 6,
+    "row_label": "GHIL-Glue[4,24]",
+    "column_header": "3",
+    "value": "73.2%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GHIL-Glue",
+    "page": 6,
+    "row_label": "GHIL-Glue[4,24]",
+    "column_header": "4",
+    "value": "62.5%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GHIL-Glue",
+    "page": 6,
+    "row_label": "GHIL-Glue[4,24]",
+    "column_header": "5",
+    "value": "49.8%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "GHIL-Glue",
+    "page": 6,
+    "row_label": "GHIL-Glue[4,24]",
+    "column_header": "Avg.Len.",
+    "value": "3.69",
+    "metric": "average length",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "Dita",
+    "page": 6,
+    "row_label": "Ours",
+    "column_header": "1",
+    "value": "94.5%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "Dita",
+    "page": 6,
+    "row_label": "Ours",
+    "column_header": "2",
+    "value": "82.5%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "Dita",
+    "page": 6,
+    "row_label": "Ours",
+    "column_header": "3",
+    "value": "72.8%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "Dita",
+    "page": 6,
+    "row_label": "Ours",
+    "column_header": "4",
+    "value": "61.3%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "Dita",
+    "page": 6,
+    "row_label": "Ours",
+    "column_header": "5",
+    "value": "50.0%",
+    "metric": "success rate (%)",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   },
+   {
+    "model": "Dita",
+    "page": 6,
+    "row_label": "Ours",
+    "column_header": "Avg.Len.",
+    "value": "3.61",
+    "metric": "average length",
+    "benchmark": "calvin",
+    "suite": "calvin",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 1000
+   }
+  ]
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "As described in Figure 7, leveraging the in-context conditioning design, Dita exhibits enhanced robustness, relying solely on third-person view images to detect subtle nuances and generate more reliable actions.",
+    "page": 13,
+    "name": "Dita",
+    "aliases": [],
+    "description": "Dita is a compact diffusion transformer vision-language-action policy.",
+    "is_vla": true
+   },
+   {
+    "quote": "We observe that OpenVLA [32] demonstrates superior pick-up performance compared to Octo [72].",
+    "page": 16,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model that discretizes robot actions into language tokens.",
+    "is_vla": true
+   },
+   {
+    "quote": "However, for tasks requiring the learning of rotational operations, such as opening a box, Octo achieves better performance.",
+    "page": 16,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot policy trained with continuous action outputs.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [
+   {
+    "quote": "We argue that the Droid dataset [31] serves as a more suitable pretraining dataset for LIBERO, as our model (334M) lacks the capacity to fully accommodate the entire OXE dataset.",
+    "page": 13,
+    "model": "Dita",
+    "dataset": "DROID",
+    "role": "pretraining"
+   },
+   {
+    "quote": "We anticipate that performance on the OXE-pretrained model can be significantly improved by scaling up the model size.",
+    "page": 13,
+    "model": "Dita",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": [
+   {
+    "model": "Diffusion Policy",
+    "page": 14,
+    "row_label": "DiffusionPolicy*[17]",
+    "column_header": "LIBERO-LONG",
+    "value": "50.5%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 14,
+    "row_label": "Octo[72]",
+    "column_header": "LIBERO-LONG",
+    "value": "51.1%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 14,
+    "row_label": "OpenVLA[32]",
+    "column_header": "LIBERO-LONG",
+    "value": "53.7%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita (pretrained on OXE)",
+    "page": 14,
+    "row_label": "Dita(pretrainedonOXE)",
+    "column_header": "LIBERO-LONG",
+    "value": "63.8%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Dita (pretrained on Droid)",
+    "page": 14,
+    "row_label": "Dita(pretrainedonDroid)",
+    "column_header": "LIBERO-LONG",
+    "value": "77.9%",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   }
+  ]
+ },
+ {
+  "models": [
+   {
+    "quote": "Since Dita can anticipate multiple future actions, we can execute multiple steps within a single inference.",
+    "page": 17,
+    "name": "Dita",
+    "aliases": [],
+    "description": "Dita is a vision-language-action policy that predicts action trajectories and can execute multiple steps per inference.",
+    "is_vla": true
+   },
+   {
+    "quote": "Specifically, Octo [72] flattens action chunks into a single vector with a unified embedding.",
+    "page": 17,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a robot policy that flattens predicted action chunks into a single vector with a unified embedding.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

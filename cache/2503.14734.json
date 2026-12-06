@@ -1,0 +1,212 @@
+[
+ {
+  "models": [
+   {
+    "quote": "To this end, we introduce GR00T N1, an open foundation model for humanoid robots.",
+    "page": 1,
+    "name": "GR00T N1",
+    "aliases": [
+     "GR00T-N1-2B"
+    ],
+    "description": "GR00T N1 is an open vision-language-action foundation model developed for generalist humanoid robots.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Recent efforts in the robot learning community (Open X-Embodiment Collaboration et al., 2024) have explored cross-embodied learning to enlarge the dataset by pooling training data from many different robots.",
+    "page": 1,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a multi-robot dataset created by aggregating training demonstrations across many different robot platforms.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "To train GR00TN1, we use a diverse set of data sources and objectives to construct the data pyramid (Fig. 1).",
+    "page": 5,
+    "name": "GR00T-N1",
+    "aliases": [
+     "GR00TN1",
+     "GR00T-N1-2B"
+    ],
+    "description": "GR00TN1 is an open foundation model for generalist humanoid robots trained using a multi-tiered data pyramid of human, synthetic, and robot demonstrations.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [
+   {
+    "quote": "For robot datasets such as our GR-1 humanoid data or OpenX-Embodiment data, we use both ground-truth robot actions as well as learned latent actions as flow-matching targets.",
+    "page": 8,
+    "model": "GR00T-N1",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We evaluate our GR00T N1 models in a diverse set of simulated and real-world benchmarks.",
+    "page": 11,
+    "name": "GR00T N1",
+    "aliases": [],
+    "description": "GR00T N1 is a foundation model for humanoid robots evaluated across simulated and real-world manipulation benchmarks.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "OpenX-Embodiment Collaboration et al. (2024) is a widely used cross-embodiment dataset for robot manipulation.",
+    "page": 9,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OpenX-Embodiment"
+    ],
+    "description": "OpenX-Embodiment is a widely used multi-robot dataset for manipulation tasks.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "Our internally collected dataset covers a broad range of general manipulation tasks, focused on Fourier GR1 through teleoperation.",
+    "page": 9,
+    "name": "GR00T N1 Humanoid Pre-Training Dataset",
+    "aliases": [],
+    "description": "The dataset covers general manipulation tasks recorded on the Fourier GR1 robot using teleoperation.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "GR00T-N1-2B achieves a success rate of 76.6% (11.5/15) in the first coordinated setting and 73.3% (11/15) in the second setting involving novel object manipulation.",
+    "page": 15,
+    "name": "GR00T-N1-2B",
+    "aliases": [
+     "GR00TN1",
+     "GR00T-N1"
+    ],
+    "description": "GR00T-N1-2B is an open foundation model for generalist humanoid robots.",
+    "is_vla": true
+   },
+   {
+    "quote": "BC-Transformer is a Transformer-based behavior cloning policy in RoboMimic (Mandlekar et al., 2021).",
+    "page": 14,
+    "name": "BC-Transformer",
+    "aliases": [
+     "BCTransformer"
+    ],
+    "description": "BC-Transformer is a Transformer-based behavior cloning policy baseline from RoboMimic.",
+    "is_vla": false
+   },
+   {
+    "quote": "Diffusion Policy (Chi et al., 2024) models action distributions through a diffusion-based generative process.",
+    "page": 14,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an action distribution baseline model employing a diffusion-based generative process.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "WehavepresentedGR00TN1,anopenfoundationmodelforgeneralisthumanoidrobots.",
+    "page": 18,
+    "name": "GR00TN1",
+    "aliases": [
+     "GR00T-N1-2B",
+     "GR00T-N1"
+    ],
+    "description": "GR00TN1 is an open foundation vision-language-action model for generalist humanoid robots.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table 4 and Table 5 present a detailed per-task comparison of our GR00T-N1-2B and the Diffusion Policy baselineacrossoursimulationbenchmarksandreal-worldbenchmarks,respectively.",
+    "page": 20,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is evaluated as a baseline policy on simulation and real-world benchmarks.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "While prompting the pretrained GR00T-N1-2B model with a post-training task instruction, we even increase the difficulty by placing the apple to the left of both hands.",
+    "page": 21,
+    "name": "GR00T-N1-2B",
+    "aliases": [
+     "GR00T-N1"
+    ],
+    "description": "GR00T-N1-2B is an open foundation vision-language-action model for generalist humanoid robots.",
+    "is_vla": true
+   },
+   {
+    "quote": "(Top) Post-trained GR00T-N1-2B successfully places the cucumber into the basket, whereas the Diffusion Policy fails due to an inaccurate grasp.",
+    "page": 21,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an imitation learning baseline evaluated on manipulation tasks.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

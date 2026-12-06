@@ -1,0 +1,175 @@
+[
+ {
+  "models": [],
+  "datasets": [
+   {
+    "quote": "We introduce BridgeDataV2, a large and diverse dataset of robotic manipulation behaviors designed to facilitate research on scalable robot learning.",
+    "page": 1,
+    "name": "BridgeData V2",
+    "aliases": [
+     "BridgeDataV2"
+    ],
+    "description": "BridgeData V2 is a large, diverse dataset containing robot manipulation demonstrations and autonomous scripted trajectories across multiple environments.",
+    "collection": [
+     "human-collected",
+     "teleoperation",
+     "programmatically-generated",
+     "scripted-policy"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": [
+     "manipulation",
+     "pick-and-place",
+     "pushing",
+     "sweeping",
+     "stacking",
+     "folding"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "RT-1[7]isalargetransformermodeltrainedviabehaviorcloningtopredictlow-levelrobotactions.",
+    "page": 6,
+    "name": "RT-1",
+    "aliases": [
+     "RT-1"
+    ],
+    "description": "RT-1 is a transformer-based vision-language-action model trained via behavior cloning to output low-level robot actions.",
+    "is_vla": true
+   },
+   {
+    "quote": "ACT instantiates this with transformers and a conditional VAE [52] training objective, allowing the model to generate multi-modalactionsequences.",
+    "page": 6,
+    "name": "ACT",
+    "aliases": [
+     "Action chunking with transformers"
+    ],
+    "description": "ACT combines transformers and a conditional VAE objective to predict multi-modal action sequences.",
+    "is_vla": false
+   },
+   {
+    "quote": "As a baseline, we evaluate a standard goal-conditioned behavior cloning method.",
+    "page": 6,
+    "name": "GCBC",
+    "aliases": [
+     "Behavioral cloning with goals"
+    ],
+    "description": "GCBC is a baseline goal-conditioned behavioral cloning policy that encodes observations and goals with ResNet-34.",
+    "is_vla": false
+   },
+   {
+    "quote": "We modify our GCBC baseline to represent the policy using a diffusion process and trainwiththeDDPMobjective[51].",
+    "page": 6,
+    "name": "D-GCBC",
+    "aliases": [
+     "Diffusion behavioral cloning"
+    ],
+    "description": "D-GCBC parameterizes a goal-conditioned policy using a diffusion process trained with the DDPM objective.",
+    "is_vla": false
+   },
+   {
+    "quote": "CRL casts goal-conditioned RL as a representation learning problem, parameterizing goal-conditioned value functions as log-linear representations analogoustocontrastivelearning[48,53,54].",
+    "page": 6,
+    "name": "CRL",
+    "aliases": [
+     "Contrastive RL"
+    ],
+    "description": "CRL formulates goal-conditioned reinforcement learning as representation learning using log-linear value functions.",
+    "is_vla": false
+   },
+   {
+    "quote": "As a baseline, we evaluate a standard language-conditionedbehaviorcloningmethod[55].",
+    "page": 6,
+    "name": "LCBC",
+    "aliases": [
+     "Behavioral cloning with language"
+    ],
+    "description": "LCBC is a baseline language-conditioned behavior cloning method that conditions a ResNet-34 image encoder on sentence embeddings using FiLM.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "BridgeDataV2 includes 13 skills that range in complexity.",
+    "page": 5,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 contains robot demonstration trajectories covering thirteen skills across diverse environments and objects.",
+    "collection": [
+     "human-collected",
+     "scripted-policy"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation",
+     "pick-and-place",
+     "pushing",
+     "sweeping",
+     "folding",
+     "stacking",
+     "articulated-object-manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "In addition, ACT was originally proposed as a single task method; we modify ACT to make it goal-conditioned.",
+    "page": 14,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is modified to be a goal-conditioned policy with a reduced chunk size.",
+    "is_vla": false
+   },
+   {
+    "quote": "We use the same hyper-parameters as the original RT-1 paper [7], except for increasing the sequence length of the transformer from 6 to 15 to accommodate for the longer episode length.",
+    "page": 15,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is implemented with an increased transformer sequence length of 15 to support longer episode lengths.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We used a Meta Quest 2 VR headset to teleoperate the robot.",
+    "page": 15,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 contains robot manipulation demonstrations collected using VR teleoperation across a variety of skills.",
+    "collection": [
+     "human-collected",
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation",
+     "pick-and-place",
+     "pushing",
+     "sweeping",
+     "stacking",
+     "folding",
+     "articulated-object-manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ }
+]

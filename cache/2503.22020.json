@@ -1,0 +1,431 @@
+[
+ {
+  "models": [
+   {
+    "quote": "We introduce CoT-VLA, a state-of-the-art 7B VLA that can understand and generate visual and action tokens.",
+    "page": 1,
+    "name": "CoT-VLA",
+    "aliases": [
+     "CoT-VLA 7B"
+    ],
+    "description": "CoT-VLA is a 7B vision-language-action model that uses subgoal image generation as visual chain-of-thought reasoning before predicting action sequences.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "For robot demonstrations, we curate a subset of the Open X-Embodiment dataset [48] (OpenX).",
+    "page": 4,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a multi-robot demonstration dataset containing manipulation trajectories across diverse environments and robot platforms.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We train our base model [67] on both the Open X-Embodiment dataset [48] and action-less video datasets [20, 27], and then fine-tune the model on task demonstrations collected on downstream robot setups used for deployment and evaluation.",
+    "page": 2,
+    "model": "CoT-VLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "In this work, we introduce CoT-VLA, bridging vision-language-action models with chain-of-thought reasoning by introducing intermediate visual goals as explicit reasoning steps.",
+    "page": 8,
+    "name": "CoT-VLA-7B",
+    "aliases": [
+     "CoT-VLA"
+    ],
+    "description": "CoT-VLA is a vision-language-action model that uses intermediate visual goals as chain-of-thought reasoning steps.",
+    "is_vla": true
+   },
+   {
+    "quote": "Diffusion Policy [10], a state-of-the-art imitation learning algorithm, is trained from scratch for each test scenario in LIBERO and Franka-Tabletop.",
+    "page": 6,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an imitation learning algorithm trained from scratch for each scenario.",
+    "is_vla": false
+   },
+   {
+    "quote": "OpenVLA [29] is an open-source VLA model that fine-tunes pretrained vision-language models on the OpenX dataset; and Octo [59] is a generalist model pretrained on OpenX without VLM initialization.",
+    "page": 6,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot policy pretrained on OpenX without vision-language model initialization.",
+    "is_vla": false
+   },
+   {
+    "quote": "For both OpenVLA and Octo, we use their published checkpoints for Bridge-V2 evaluations and fine-tune them for our LIBERO and Franka-Tabletop experiments.",
+    "page": 6,
+    "name": "Octo (fine-tuned)",
+    "aliases": [],
+    "description": "Octo fine-tuned for downstream task suites.",
+    "is_vla": false
+   },
+   {
+    "quote": "OpenVLA [29] is an open-source VLA model that fine-tunes pretrained vision-language models on the OpenX dataset; and Octo [59] is a generalist model pretrained on OpenX without VLM initialization.",
+    "page": 6,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action model that fine-tunes pretrained vision-language models on OpenX.",
+    "is_vla": true
+   },
+   {
+    "quote": "For both OpenVLA and Octo, we use their published checkpoints for Bridge-V2 evaluations and fine-tune them for our LIBERO and Franka-Tabletop experiments.",
+    "page": 6,
+    "name": "OpenVLA (fine-tuned)",
+    "aliases": [],
+    "description": "OpenVLA fine-tuned on downstream robot demonstration data.",
+    "is_vla": true
+   },
+   {
+    "quote": "SUSIE [2], a two-stage approach, combines instruction-guided image editing for goal generation with a goal-conditioned policy for action generation.",
+    "page": 6,
+    "name": "SUSIE",
+    "aliases": [],
+    "description": "SUSIE combines instruction-guided image editing for goal generation with a goal-conditioned policy for action generation.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": [
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DiffusionPolicy",
+    "column_header": "Average(↑)",
+    "value": "72.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DiffusionPolicy",
+    "column_header": "Spatial(↑)",
+    "value": "78.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DiffusionPolicy",
+    "column_header": "Object(↑)",
+    "value": "92.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DiffusionPolicy",
+    "column_header": "Goal(↑)",
+    "value": "68.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 5,
+    "row_label": "DiffusionPolicy",
+    "column_header": "Long(↑)",
+    "value": "50.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo (fine-tuned)",
+    "page": 5,
+    "row_label": "Octofine-tuned",
+    "column_header": "Average(↑)",
+    "value": "75.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo (fine-tuned)",
+    "page": 5,
+    "row_label": "Octofine-tuned",
+    "column_header": "Spatial(↑)",
+    "value": "78.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo (fine-tuned)",
+    "page": 5,
+    "row_label": "Octofine-tuned",
+    "column_header": "Object(↑)",
+    "value": "85.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo (fine-tuned)",
+    "page": 5,
+    "row_label": "Octofine-tuned",
+    "column_header": "Goal(↑)",
+    "value": "84.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo (fine-tuned)",
+    "page": 5,
+    "row_label": "Octofine-tuned",
+    "column_header": "Long(↑)",
+    "value": "51.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 5,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "Average(↑)",
+    "value": "76.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 5,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "Spatial(↑)",
+    "value": "84.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 5,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "Object(↑)",
+    "value": "88.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 5,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "Goal(↑)",
+    "value": "79.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA (fine-tuned)",
+    "page": 5,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "Long(↑)",
+    "value": "53.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "CoT-VLA-7B",
+    "page": 5,
+    "row_label": "CoT-VLA-7B(ours)",
+    "column_header": "Average(↑)",
+    "value": "81.13",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "CoT-VLA-7B",
+    "page": 5,
+    "row_label": "CoT-VLA-7B(ours)",
+    "column_header": "Spatial(↑)",
+    "value": "87.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "CoT-VLA-7B",
+    "page": 5,
+    "row_label": "CoT-VLA-7B(ours)",
+    "column_header": "Object(↑)",
+    "value": "91.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "CoT-VLA-7B",
+    "page": 5,
+    "row_label": "CoT-VLA-7B(ours)",
+    "column_header": "Goal(↑)",
+    "value": "87.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "CoT-VLA-7B",
+    "page": 5,
+    "row_label": "CoT-VLA-7B(ours)",
+    "column_header": "Long(↑)",
+    "value": "69.0",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   }
+  ]
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We select part of the Open X-Embodiment dataset [48] as our robot demonstration pre-training data, and Some- thing2Something [20], and EPIC-KITCHEN-100 [27] as our action-less video data.",
+    "page": 13,
+    "name": "CoT-VLA",
+    "aliases": [],
+    "description": "CoT-VLA is a vision-language-action model that uses visual chain-of-thought reasoning.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We select part of the Open X-Embodiment dataset [48] as our robot demonstration pre-training data, and Some- thing2Something [20], and EPIC-KITCHEN-100 [27] as our action-less video data.",
+    "page": 13,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a robot demonstration dataset used for model pre-training.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We select part of the Open X-Embodiment dataset [48] as our robot demonstration pre-training data, and Some- thing2Something [20], and EPIC-KITCHEN-100 [27] as our action-less video data.",
+    "page": 13,
+    "model": "CoT-VLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ }
+]

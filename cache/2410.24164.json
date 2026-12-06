@@ -1,0 +1,257 @@
+[
+ {
+  "models": [
+   {
+    "quote": "π 0 uses conditional flow matching [28, 32] to model the continuous distribution of actions.",
+    "page": 4,
+    "name": "π0",
+    "aliases": [
+     "pi0"
+    ],
+    "description": "π0 is a vision-language-action model that combines a pre-trained vision-language model backbone with flow matching for continuous action chunk generation.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "In our training framework, we first assemble a pre-training mixture consisting of a weighted combination of our own dexterous manipulation datasets (Section V-C), collected on 7 different robot configurations for 68 different tasks, and the entire OXE dataset [10], which contains data from 22 robots.",
+    "page": 4,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is an open-source cross-embodiment dataset containing demonstration data from 22 robots.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "In our training framework, we first assemble a pre-training mixture consisting of a weighted combination of our own dexterous manipulation datasets (Section V-C), collected on 7 different robot configurations for 68 different tasks, and the entire OXE dataset [10], which contains data from 22 robots.",
+    "page": 4,
+    "model": "π0",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We add 300M parameters for the action expert (which is initialized from scratch) for a total of 3.3 billion parameters.",
+    "page": 5,
+    "name": "π0",
+    "aliases": [
+     "pi0",
+     "pi-zero",
+     "π"
+    ],
+    "description": "π0 is a 3.3-billion-parameter vision-language-action model combining a PaliGemma backbone with a conditional flow matching action expert.",
+    "is_vla": true
+   },
+   {
+    "quote": "In addition to our main VLA model, we also trained a similar baseline model that did not use a VLM initialization for ablation experiments.",
+    "page": 5,
+    "name": "π0-small",
+    "aliases": [
+     "pi0-small",
+     "pi-zero-small"
+    ],
+    "description": "π0-small is a 470M parameter baseline model that does not use a VLM initialization.",
+    "is_vla": false
+   },
+   {
+    "quote": "We compare to OpenVLA [24], a 7B parameter VLA model that was originally trained on the OXE dataset [10].",
+    "page": 7,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a 7B parameter vision-language-action model trained on robot demonstrations.",
+    "is_vla": true
+   },
+   {
+    "quote": "While Octo is not a VLA, it does use a diffusion process to generate actions, providing a valuable point of comparison for our flow matching VLA.",
+    "page": 7,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a 93M parameter diffusion-based robot policy.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We compare to OpenVLA [24], a 7B parameter VLA model that was originally trained on the OXE dataset [10].",
+    "page": 7,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is a multi-robot manipulation dataset used for pretraining robot foundation models.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling",
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We compare to OpenVLA [24], a 7B parameter VLA model that was originally trained on the OXE dataset [10].",
+    "page": 7,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Our model incorporates Internet-scale vision-language model (VLM) pre-training with flow matching for representing com- plex high-frequency action chunks.",
+    "page": 11,
+    "name": "π0",
+    "aliases": [
+     "pi-zero",
+     "pi_0"
+    ],
+    "description": "π0 is a vision-language-action robot foundation model combining VLM pre-training with flow matching for high-frequency action chunks.",
+    "is_vla": true
+   },
+   {
+    "quote": "We compare our model after fine-tuning both to Open- VLA [24] and Octo [50], which also employ a pre-training andfine-tuningrecipe.",
+    "page": 9,
+    "name": "OpenVLA",
+    "aliases": [
+     "Open-VLA"
+    ],
+    "description": "OpenVLA is a pre-trained and fine-tuned vision-language-action model baseline.",
+    "is_vla": true
+   },
+   {
+    "quote": "We compare our model after fine-tuning both to Open- VLA [24] and Octo [50], which also employ a pre-training andfine-tuningrecipe.",
+    "page": 9,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a pre-trained and fine-tuned robot foundation model baseline.",
+    "is_vla": true
+   },
+   {
+    "quote": "We also compare to ACT [57] and Diffusion Policy [9], which are designed specifically for learning dexterous tasks from smaller datasets.",
+    "page": 9,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is a model designed specifically for learning dexterous manipulation tasks from small datasets.",
+    "is_vla": false
+   },
+   {
+    "quote": "We also compare to ACT [57] and Diffusion Policy [9], which are designed specifically for learning dexterous tasks from smaller datasets.",
+    "page": 9,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is a visuomotor policy model designed for learning dexterous tasks via action diffusion.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Our pre-training mixture consists of 10,000 hours of dexterous manipulation data from 7 different robot configurations and 68 tasks, in addition to large amounts of previously collected robot manipulation data from OXE [10], DROID [23], and Bridge [52].",
+    "page": 11,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is a multi-robot dataset included in the pre-training mixture.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "Our pre-training mixture consists of 10,000 hours of dexterous manipulation data from 7 different robot configurations and 68 tasks, in addition to large amounts of previously collected robot manipulation data from OXE [10], DROID [23], and Bridge [52].",
+    "page": 11,
+    "name": "DROID",
+    "aliases": [
+     "DROID"
+    ],
+    "description": "DROID is a robot manipulation dataset included in the pre-training data mixture.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "Our pre-training mixture consists of 10,000 hours of dexterous manipulation data from 7 different robot configurations and 68 tasks, in addition to large amounts of previously collected robot manipulation data from OXE [10], DROID [23], and Bridge [52].",
+    "page": 11,
+    "name": "BridgeData V2",
+    "aliases": [
+     "Bridge"
+    ],
+    "description": "Bridge is a robot manipulation dataset included in the pre-training data mixture.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "Our pre-training mixture consists of 10,000 hours of dexterous manipulation data from 7 different robot configurations and 68 tasks, in addition to large amounts of previously collected robot manipulation data from OXE [10], DROID [23], and Bridge [52].",
+    "page": 11,
+    "model": "π0",
+    "dataset": "Open X-Embodiment",
+    "role": "pretraining"
+   },
+   {
+    "quote": "Our pre-training mixture consists of 10,000 hours of dexterous manipulation data from 7 different robot configurations and 68 tasks, in addition to large amounts of previously collected robot manipulation data from OXE [10], DROID [23], and Bridge [52].",
+    "page": 11,
+    "model": "π0",
+    "dataset": "DROID",
+    "role": "pretraining"
+   },
+   {
+    "quote": "Our pre-training mixture consists of 10,000 hours of dexterous manipulation data from 7 different robot configurations and 68 tasks, in addition to large amounts of previously collected robot manipulation data from OXE [10], DROID [23], and Bridge [52].",
+    "page": 11,
+    "model": "π0",
+    "dataset": "BridgeData V2",
+    "role": "pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Since the model generates an entire H-step action chunk at once, we can execute up to H actions before we need to run inference again.",
+    "page": 16,
+    "name": "\\u03c00",
+    "aliases": [
+     "pi0",
+     "pi-zero",
+     "\\u03c00"
+    ],
+    "description": "\\u03c00 generates an entire multi-step action chunk at once, allowing several actions to be executed before re-running inference.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

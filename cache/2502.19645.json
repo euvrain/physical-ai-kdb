@@ -1,0 +1,1271 @@
+[
+ {
+  "models": [
+   {
+    "quote": "We conduct our study using OpenVLA [23] as the base model, adapting it via LoRA fine-tuning [14] due to our relatively small training datasets (500 demonstrations versus 1M demonstrations for pretraining).",
+    "page": 4,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is used as the base vision-language-action model for studying adaptation and fine-tuning.",
+    "is_vla": true
+   },
+   {
+    "quote": "WeproposeOpenVLA- OFT,aninstantiationofthisrecipe,whichsetsanewstateofthe artontheLIBEROsimulationbenchmark,significantlyboosting OpenVLA’s average success rate across four task suites from 76.5% to 97.1% while increasing action generation throughput by26×.",
+    "page": 1,
+    "name": "OpenVLA-OFT",
+    "aliases": [],
+    "description": "OpenVLA-OFT is an instantiation of the Optimized Fine-Tuning recipe designed to enhance inference efficiency and task performance.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We denote policies fine-tuned from the OpenVLA base model using our OFT recipe as OpenVLA-OFT.",
+    "page": 7,
+    "name": "OpenVLA-OFT",
+    "aliases": [
+     "OpenVLA-OFT"
+    ],
+    "description": "OpenVLA-OFT adapts OpenVLA using parallel decoding, action chunking, continuous actions, and an L1 regression loss.",
+    "is_vla": true
+   },
+   {
+    "quote": "We denote the OpenVLA policy instantiated through this augmented fine-tuning recipe as OpenVLA-OFT+.",
+    "page": 7,
+    "name": "OpenVLA-OFT+",
+    "aliases": [
+     "OpenVLA-OFT+"
+    ],
+    "description": "OpenVLA-OFT+ extends OpenVLA-OFT with FiLM conditioning for bimanual manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Our primary baseline in this study is the base OpenVLA model fine-tuned using the original fine-tuning recipe.",
+    "page": 5,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action model used as the base model for fine-tuning.",
+    "is_vla": true
+   },
+   {
+    "quote": "Notably, our enhanced fine-tuned OpenVLA policies outperform even the best fine-tuned π 0 policies [3, 38]—which benefit from a base model with larger-scale pretraining and a more sophisticated learning objective (flow matching [25])—as well as Multimodal Diffusion Transformer (MDT) [40] and Seer [50] policies.",
+    "page": 7,
+    "name": "π0",
+    "aliases": [
+     "pi0",
+     "pi_0"
+    ],
+    "description": "pi0 is a flow-matching vision-language-action model.",
+    "is_vla": true
+   },
+   {
+    "quote": "However, for broader comparison, we also include LIBERO results from prior state-of-the-art imitation learning methods, such as Diffusion Policy [5], Octo [49], DiT Policy [13], Seer [50], MDT [40], and π 0 [3].",
+    "page": 5,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot policy pretrained on large-scale demonstration datasets.",
+    "is_vla": true
+   },
+   {
+    "quote": "Among VLAs, we observe distinct characteristics: RDT-1B achieves good language following through its “Alternating Condition Injection” scheme [27], but shows a limitation in handling closed-loop feedback.",
+    "page": 8,
+    "name": "RDT-1B",
+    "aliases": [],
+    "description": "RDT-1B is a 1-billion parameter diffusion-based vision-language-action foundation model.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "(See Appendix G for other additional experiments, including scaling OpenVLA-OFT up to larger datasets—in both the LIBERO simulation setting as well as a real-world single-arm robot manipulation setting with over 50K demonstrations from the BridgeData V2 dataset [52].)",
+    "page": 7,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 contains over 50,000 real-world single-arm demonstrations.",
+    "collection": [
+     "teleoperation",
+     "scripted-policy"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "Note that Seer uses additional LIBERO-90 pretraining data.",
+    "page": 5,
+    "name": "LIBERO-90",
+    "aliases": [],
+    "description": "LIBERO-90 is used as pretraining data for robot policies.",
+    "collection": [
+     "simulated-teleoperation"
+    ],
+    "embodiments": [
+     "franka-panda"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "Note that Seer uses additional LIBERO-90 pretraining data.",
+    "page": 5,
+    "model": "Seer",
+    "dataset": "LIBERO-90",
+    "role": "pretraining"
+   }
+  ],
+  "results": [
+   {
+    "model": "Diffusion Policy",
+    "page": 6,
+    "row_label": "Diffusion Policy (scratch) [5]",
+    "column_header": "Spatial SR(%)",
+    "value": "78.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 6,
+    "row_label": "Diffusion Policy (scratch) [5]",
+    "column_header": "Object SR(%)",
+    "value": "92.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 6,
+    "row_label": "Diffusion Policy (scratch) [5]",
+    "column_header": "Goal SR(%)",
+    "value": "68.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 6,
+    "row_label": "Diffusion Policy (scratch) [5]",
+    "column_header": "Long SR(%)",
+    "value": "50.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 6,
+    "row_label": "Diffusion Policy (scratch) [5]",
+    "column_header": "Average SR(%)",
+    "value": "72.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 6,
+    "row_label": "Octo (fine-tuned) [49]",
+    "column_header": "Spatial SR(%)",
+    "value": "78.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 6,
+    "row_label": "Octo (fine-tuned) [49]",
+    "column_header": "Object SR(%)",
+    "value": "85.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 6,
+    "row_label": "Octo (fine-tuned) [49]",
+    "column_header": "Goal SR(%)",
+    "value": "84.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 6,
+    "row_label": "Octo (fine-tuned) [49]",
+    "column_header": "Long SR(%)",
+    "value": "51.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo",
+    "page": 6,
+    "row_label": "Octo (fine-tuned) [49]",
+    "column_header": "Average SR(%)",
+    "value": "75.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "DiT Policy",
+    "page": 6,
+    "row_label": "DiT Policy (fine-tuned) [13]",
+    "column_header": "Spatial SR(%)",
+    "value": "84.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "DiT Policy",
+    "page": 6,
+    "row_label": "DiT Policy (fine-tuned) [13]",
+    "column_header": "Object SR(%)",
+    "value": "96.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "DiT Policy",
+    "page": 6,
+    "row_label": "DiT Policy (fine-tuned) [13]",
+    "column_header": "Goal SR(%)",
+    "value": "85.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "DiT Policy",
+    "page": 6,
+    "row_label": "DiT Policy (fine-tuned) [13]",
+    "column_header": "Long SR(%)",
+    "value": "63.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "DiT Policy",
+    "page": 6,
+    "row_label": "DiT Policy (fine-tuned) [13]",
+    "column_header": "Average SR(%)",
+    "value": "82.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) [23]",
+    "column_header": "Spatial SR(%)",
+    "value": "84.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) [23]",
+    "column_header": "Object SR(%)",
+    "value": "88.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) [23]",
+    "column_header": "Goal SR(%)",
+    "value": "79.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) [23]",
+    "column_header": "Long SR(%)",
+    "value": "53.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) [23]",
+    "column_header": "Average SR(%)",
+    "value": "76.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD and AC)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC",
+    "column_header": "Spatial SR(%)",
+    "value": "91.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD and AC)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC",
+    "column_header": "Object SR(%)",
+    "value": "92.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD and AC)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC",
+    "column_header": "Goal SR(%)",
+    "value": "90.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD and AC)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC",
+    "column_header": "Long SR(%)",
+    "value": "86.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD and AC)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC",
+    "column_header": "Average SR(%)",
+    "value": "90.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD, AC, Cont-Diffusion)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC, Cont-Diffusion",
+    "column_header": "Spatial SR(%)",
+    "value": "96.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD, AC, Cont-Diffusion)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC, Cont-Diffusion",
+    "column_header": "Object SR(%)",
+    "value": "98.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD, AC, Cont-Diffusion)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC, Cont-Diffusion",
+    "column_header": "Goal SR(%)",
+    "value": "95.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD, AC, Cont-Diffusion)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC, Cont-Diffusion",
+    "column_header": "Long SR(%)",
+    "value": "91.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA (with PD, AC, Cont-Diffusion)",
+    "page": 6,
+    "row_label": "OpenVLA (fine-tuned) + PD & AC, Cont-Diffusion",
+    "column_header": "Average SR(%)",
+    "value": "95.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Spatial SR(%)",
+    "value": "96.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Object SR(%)",
+    "value": "98.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Goal SR(%)",
+    "value": "96.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Long SR(%)",
+    "value": "90.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Average SR(%)",
+    "value": "95.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "MDT (2% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 2% language annotations) [40]",
+    "column_header": "Spatial SR(%)",
+    "value": "78.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "MDT (2% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 2% language annotations) [40]",
+    "column_header": "Object SR(%)",
+    "value": "87.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "MDT (2% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 2% language annotations) [40]",
+    "column_header": "Goal SR(%)",
+    "value": "73.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "MDT (2% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 2% language annotations) [40]",
+    "column_header": "Long SR(%)",
+    "value": "64.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "MDT (2% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 2% language annotations) [40]",
+    "column_header": "Average SR(%)",
+    "value": "76.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "MDT (100% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 100% language annotations)*",
+    "column_header": "Spatial SR(%)",
+    "value": "95.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "MDT (100% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 100% language annotations)*",
+    "column_header": "Object SR(%)",
+    "value": "97.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "MDT (100% language)",
+    "page": 6,
+    "row_label": "MDT (scratch; with 100% language annotations)*",
+    "column_header": "Long SR(%)",
+    "value": "83.0",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Seer (scratch)",
+    "page": 6,
+    "row_label": "Seer (scratch) [50]",
+    "column_header": "Long SR(%)",
+    "value": "78.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Seer (fine-tuned)",
+    "page": 6,
+    "row_label": "Seer (pretrained on LIBERO-90, then fine-tuned) [50]",
+    "column_header": "Long SR(%)",
+    "value": "87.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio, original dataset)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Spatial SR(%)",
+    "value": "95.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio, original dataset)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Object SR(%)",
+    "value": "94.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio, original dataset)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Goal SR(%)",
+    "value": "95.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio, original dataset)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Long SR(%)",
+    "value": "93.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio, original dataset)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Average SR(%)",
+    "value": "94.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "π0 + FAST",
+    "page": 6,
+    "row_label": "π0 + FAST (fine-tuned) [38]",
+    "column_header": "Spatial SR(%)",
+    "value": "96.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0 + FAST",
+    "page": 6,
+    "row_label": "π0 + FAST (fine-tuned) [38]",
+    "column_header": "Object SR(%)",
+    "value": "96.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0 + FAST",
+    "page": 6,
+    "row_label": "π0 + FAST (fine-tuned) [38]",
+    "column_header": "Goal SR(%)",
+    "value": "88.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0 + FAST",
+    "page": 6,
+    "row_label": "π0 + FAST (fine-tuned) [38]",
+    "column_header": "Long SR(%)",
+    "value": "60.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0 + FAST",
+    "page": 6,
+    "row_label": "π0 + FAST (fine-tuned) [38]",
+    "column_header": "Average SR(%)",
+    "value": "85.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0",
+    "page": 6,
+    "row_label": "π0 (fine-tuned) [3]",
+    "column_header": "Spatial SR(%)",
+    "value": "96.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0",
+    "page": 6,
+    "row_label": "π0 (fine-tuned) [3]",
+    "column_header": "Object SR(%)",
+    "value": "98.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0",
+    "page": 6,
+    "row_label": "π0 (fine-tuned) [3]",
+    "column_header": "Goal SR(%)",
+    "value": "95.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0",
+    "page": 6,
+    "row_label": "π0 (fine-tuned) [3]",
+    "column_header": "Long SR(%)",
+    "value": "85.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "π0",
+    "page": 6,
+    "row_label": "π0 (fine-tuned) [3]",
+    "column_header": "Average SR(%)",
+    "value": "94.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Spatial SR(%)",
+    "value": "97.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Object SR(%)",
+    "value": "98.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Goal SR(%)",
+    "value": "97.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Long SR(%)",
+    "value": "94.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   },
+   {
+    "model": "OpenVLA-OFT (with wrist camera and proprio)",
+    "page": 6,
+    "row_label": "OpenVLA-OFT (OpenVLA (fine-tuned) + PD & AC, Cont-L1) (ours)",
+    "column_header": "Average SR(%)",
+    "value": "97.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 50
+   }
+  ]
+ },
+ {
+  "models": [
+   {
+    "quote": "Finally, OpenVLA-OFT+ achieves the highest performance across both task execution and language following (see Figure 7 for examples of successful task rollouts).",
+    "page": 9,
+    "name": "OpenVLA-OFT+",
+    "aliases": [],
+    "description": "OpenVLA-OFT+ attains strong performance across both task execution and language following on ALOHA robot tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "The original OpenVLA formulation, even with just the additional wrist camera inputs, shows poor efficiency with 1.8 Hz throughput and 0.543 sec latency.",
+    "page": 9,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA shows poor inference efficiency when processing extra wrist camera inputs.",
+    "is_vla": true
+   },
+   {
+    "quote": "ACT achieves the highest speed by combining L1 regression-based single-pass action generation (like OpenVLA-OFT+) with its compact architecture.",
+    "page": 10,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT achieves fast inference by generating actions in a single forward pass via L1 regression using a compact architecture.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "OpenVLA combines a fused vision backbone (with both SigLIP [55] and DINOv2 [35] vision transformers), a Llama-2 7B language model [51], and a 3-layer MLP projector with GELU activation [11] for projecting visual features into the language embedding space.",
+    "page": 14,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA integrates a fused SigLIP and DINOv2 visual backbone with a Llama-2 7B language model to output discrete action tokens.",
+    "is_vla": true
+   },
+   {
+    "quote": "In Section V and Table I, we report results with OpenVLA-OFT policies trained on each task suite independently.",
+    "page": 16,
+    "name": "OpenVLA-OFT",
+    "aliases": [],
+    "description": "OpenVLA-OFT adapts OpenVLA with parallel decoding, continuous action chunks, and multi-image processing.",
+    "is_vla": true
+   },
+   {
+    "quote": "The complete OpenVLA-OFT+ architecture is illustrated in Figure 1.",
+    "page": 14,
+    "name": "OpenVLA-OFT+",
+    "aliases": [],
+    "description": "OpenVLA-OFT+ extends OpenVLA-OFT by adding FiLM modulation conditioned on task language embeddings to the vision transformers.",
+    "is_vla": true
+   },
+   {
+    "quote": "Table VI lists hyperparameters for ACT [56] trained from scratch on each task.",
+    "page": 15,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is an action-chunking transformer policy baseline trained directly on task demonstrations.",
+    "is_vla": false
+   },
+   {
+    "quote": "For Diffusion Policy training, we use the DROID implementation [22], which conditions action predictions on DistilBERT [42] language embeddings of the task description.",
+    "page": 15,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an action diffusion model baseline evaluated with language conditioning from DistilBERT.",
+    "is_vla": false
+   },
+   {
+    "quote": "Hyperparameters for RDT-1B fine-tuning are shown in Table VIII.",
+    "page": 15,
+    "name": "RDT-1B",
+    "aliases": [],
+    "description": "RDT-1B is a 1-billion-parameter foundation model baseline for robotic manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "We evaluate the performance of OpenVLA-OFT policies produced by fine-tuning the underlying Prismatic VLM [21] directly on the LIBERO downstream datasets without OpenVLA’s Open X-Embodiment [34] robot pretraining.",
+    "page": 16,
+    "name": "Prismatic VLM",
+    "aliases": [],
+    "description": "Prismatic VLM is the vision-language backbone underlying OpenVLA before robot pretraining.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We evaluate OpenVLA-OFT on a subset of BridgeData V2 WidowX robot tasks from the evaluation suite used in the original OpenVLA work [23].",
+    "page": 16,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 contains over 50,000 real robot demonstration trajectories recorded on the WidowX platform.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "We evaluate the performance of OpenVLA-OFT policies produced by fine-tuning the underlying Prismatic VLM [21] directly on the LIBERO downstream datasets without OpenVLA’s Open X-Embodiment [34] robot pretraining.",
+    "page": 16,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a multi-robot dataset used for generalist robot policy pretraining.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We evaluate the performance of OpenVLA-OFT policies produced by fine-tuning the underlying Prismatic VLM [21] directly on the LIBERO downstream datasets without OpenVLA’s Open X-Embodiment [34] robot pretraining.",
+    "page": 16,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "pretraining"
+   },
+   {
+    "quote": "We evaluate OpenVLA-OFT on a subset of BridgeData V2 WidowX robot tasks from the evaluation suite used in the original OpenVLA work [23].",
+    "page": 16,
+    "model": "OpenVLA-OFT",
+    "dataset": "BridgeData V2",
+    "role": "fine-tuning"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "WespecifythehyperparametersforthefullOpenVLA-OFTapproachwhichincludesparalleldecoding,actionchunking,continuousactionswithL1regression,andadditionalinputs(wristcameraandrobotstate).",
+    "page": 17,
+    "name": "OpenVLA-OFT",
+    "aliases": [],
+    "description": "OpenVLA-OFT incorporates parallel decoding, action chunking, continuous actions with L1 regression, and wrist camera plus robot state inputs.",
+    "is_vla": true
+   },
+   {
+    "quote": "WespecifythehyperparametersforthefullOpenVLA-OFT+approachwhichincludesparalleldecoding,actionchunking,continuousactionswithL1regression,additionalinputs(twowristcameraimagesandrobotstate),andFiLM.",
+    "page": 17,
+    "name": "OpenVLA-OFT+",
+    "aliases": [],
+    "description": "OpenVLA-OFT+ incorporates dual wrist camera images and FiLM conditioning for ALOHA experiments.",
+    "is_vla": true
+   },
+   {
+    "quote": "Allmodelsaretrainedfromscratchforatleast5000epochs,asrecommendedbytheauthorsofACT.",
+    "page": 18,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is a robot imitation learning baseline trained from scratch for ALOHA experiments.",
+    "is_vla": false
+   },
+   {
+    "quote": "This configuration follows the DROID implementation [22] with twomodifications:multipleinputimagesfortheALOHArobotsetupandlargerimagesize(224x224px)forfaircomparisonwithothermethods.",
+    "page": 18,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is configured following the DROID implementation with multiple input images for ALOHA experiments.",
+    "is_vla": false
+   },
+   {
+    "quote": "This configuration follows default parameters from the RDT-1B codebase [27].",
+    "page": 18,
+    "name": "RDT-1B",
+    "aliases": [],
+    "description": "RDT-1B is a 1-billion-parameter foundation model evaluated on ALOHA tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "This configuration followsthedefaultsettingsspecifiedintheoriginalπ0projectcodebase[3].",
+    "page": 19,
+    "name": "π0",
+    "aliases": [
+     "pi0",
+     "pi-zero"
+    ],
+    "description": "π0 is a vision-language-action model evaluated using flow matching on ALOHA experiments.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Here we train a single policy on all four LIBERO task suites combined, without FiLM (“OpenVLA-OFT”) and with FiLM (“OpenVLA-OFT+”).",
+    "page": 23,
+    "name": "OpenVLA-OFT",
+    "aliases": [],
+    "description": "OpenVLA-OFT is a fine-tuned vision-language-action policy trained without FiLM conditioning.",
+    "is_vla": true
+   },
+   {
+    "quote": "Here we train a single policy on all four LIBERO task suites combined, without FiLM (“OpenVLA-OFT”) and with FiLM (“OpenVLA-OFT+”).",
+    "page": 23,
+    "name": "OpenVLA-OFT+",
+    "aliases": [],
+    "description": "OpenVLA-OFT+ is a fine-tuned vision-language-action policy that incorporates FiLM conditioning.",
+    "is_vla": true
+   },
+   {
+    "quote": "OpenVLA-OFT surpasses OpenVLA in average task performance and even demonstrates effective language following without FiLM.",
+    "page": 24,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action baseline model evaluated on WidowX robot tasks.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

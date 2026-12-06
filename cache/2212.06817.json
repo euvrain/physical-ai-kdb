@@ -1,0 +1,317 @@
+[
+ {
+  "models": [
+   {
+    "quote": "In this paper, we present a model class, dubbed Robotics Transformer, that exhibits promising scalable model properties.",
+    "page": 1,
+    "name": "RT-1",
+    "aliases": [
+     "Robotics Transformer",
+     "Robotics Transformer 1"
+    ],
+    "description": "Robotics Transformer (RT-1) is a sequence model designed for real-world robotic control that maps vision and language instructions to robot actions.",
+    "is_vla": true
+   },
+   {
+    "quote": "Behavior Transformer (Shafiullah et al., 2022) and Gato (Reed et al., 2022) advocate for training a single model on large-scale robotic and non-robotic datasets.",
+    "page": 3,
+    "name": "Gato",
+    "aliases": [],
+    "description": "Gato is a multi-task model trained across robotic and non-robotic datasets.",
+    "is_vla": true
+   },
+   {
+    "quote": "Behavior Transformer (Shafiullah et al., 2022) and Gato (Reed et al., 2022) advocate for training a single model on large-scale robotic and non-robotic datasets.",
+    "page": 3,
+    "name": "Behavior Transformer",
+    "aliases": [],
+    "description": "Behavior Transformer trains a single model on large-scale robotic datasets.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Our training data consists of human-provided demonstrations, and we annotate each episode with a textualdescriptionoftheinstructionthattherobotjustperformed.",
+    "page": 4,
+    "name": "RT-1 dataset",
+    "aliases": [],
+    "description": "The RT-1 dataset consists of human demonstrations annotated with textual instruction descriptions across multiple kitchen tasks.",
+    "collection": [
+     "human-collected"
+    ],
+    "embodiments": [
+     "google-robot"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "Our training data consists of human-provided demonstrations, and we annotate each episode with a textualdescriptionoftheinstructionthattherobotjustperformed.",
+    "page": 4,
+    "model": "RT-1",
+    "dataset": "RT-1 dataset",
+    "role": "pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Our model is built on a Transformer architecture (Vaswani et al., 2017) and takes a history of images and task description as input and directly outputs tokenized actions, as shown in Fig. 1a and in detail in Fig. 3.",
+    "page": 5,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a Transformer-based vision-language-action model that maps an image history and natural language instruction to tokenized robot actions.",
+    "is_vla": true
+   },
+   {
+    "quote": "Gato is, similarly to RT-1, based on a Transformer architecture, but varies from RT-1 in multiple aspects.",
+    "page": 8,
+    "name": "Gato",
+    "aliases": [],
+    "description": "Gato is a Transformer-based multi-modal baseline evaluated for comparison with RT-1.",
+    "is_vla": true
+   },
+   {
+    "quote": "BC-Z is based on a ResNet architecture, and was used in SayCan (Ahn et al., 2022).",
+    "page": 8,
+    "name": "BC-Z",
+    "aliases": [],
+    "description": "BC-Z is a ResNet-based imitation learning policy used as a baseline.",
+    "is_vla": true
+   },
+   {
+    "quote": "In addition to the original BC-Z model size, we also compare our method to a larger version of BC-Z that has a similar number of parameters to RT-1 and refer to it as BC-Z XL.",
+    "page": 8,
+    "name": "BC-Z XL",
+    "aliases": [],
+    "description": "BC-Z XL is a scaled-up version of BC-Z with a parameter count comparable to RT-1.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Overall, we find that RT-1 has high general performance, while exhibiting impressive degrees of generalization and robustness.",
+    "page": 10,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a vision-language-action model designed for multi-task robotic manipulation with high performance, generalization, and robustness.",
+    "is_vla": true
+   },
+   {
+    "quote": "Specifically, we compare to the model architectures used by Gato (Reed et al., 2022) and BC-Z (Jang et al., 2021), as well as a larger version of BC-Z, which we refer to as BC-Z XL.",
+    "page": 9,
+    "name": "Gato",
+    "aliases": [],
+    "description": "Gato is a generalist multi-modal model architecture evaluated as a baseline for robotic manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Specifically, we compare to the model architectures used by Gato (Reed et al., 2022) and BC-Z (Jang et al., 2021), as well as a larger version of BC-Z, which we refer to as BC-Z XL.",
+    "page": 9,
+    "name": "BC-Z",
+    "aliases": [],
+    "description": "BC-Z is an imitation learning baseline policy conditioned on natural language task commands.",
+    "is_vla": true
+   },
+   {
+    "quote": "Specifically, we compare to the model architectures used by Gato (Reed et al., 2022) and BC-Z (Jang et al., 2021), as well as a larger version of BC-Z, which we refer to as BC-Z XL.",
+    "page": 9,
+    "name": "BC-Z XL",
+    "aliases": [
+     "BC-ZXL"
+    ],
+    "description": "BC-Z XL is a scaled-up capacity variant of the BC-Z baseline architecture.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We presented Robotics Transformer 1, RT-1, a robot learning method that can effectively absorb large amounts of data and scales with data quantity and diversity.",
+    "page": 15,
+    "name": "RT-1",
+    "aliases": [
+     "Robotics Transformer 1"
+    ],
+    "description": "RT-1 is a Transformer-based vision-language-action policy trained on large demonstration datasets.",
+    "is_vla": true
+   },
+   {
+    "quote": "Due to this generalization difficulty, SayCan with Gato is not able to finish any long horizon task, and SayCan with BC-Z is able to achieve a success rate of 13%.",
+    "page": 13,
+    "name": "Gato",
+    "aliases": [],
+    "description": "Gato is a multi-modal multi-task generalist baseline evaluated within the SayCan framework.",
+    "is_vla": true
+   },
+   {
+    "quote": "Due to this generalization difficulty, SayCan with Gato is not able to finish any long horizon task, and SayCan with BC-Z is able to achieve a success rate of 13%.",
+    "page": 13,
+    "name": "BC-Z",
+    "aliases": [],
+    "description": "BC-Z is an imitation learning baseline evaluated within the SayCan framework.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We trained RT-1 on a large dataset of demonstrations containing over 130k episodes collected over the course of 17 months with 13 robots.",
+    "page": 15,
+    "name": "Everyday Robots dataset",
+    "aliases": [],
+    "description": "A large demonstration dataset of over 130k episodes was recorded over 17 months using 13 Everyday Robots.",
+    "collection": [
+     "human-collected",
+     "teleoperation"
+    ],
+    "embodiments": [
+     "google-robot"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We trained RT-1 on a large dataset of demonstrations containing over 130k episodes collected over the course of 17 months with 13 robots.",
+    "page": 15,
+    "model": "RT-1",
+    "dataset": "Everyday Robots dataset",
+    "role": "pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We present the Model Card for RT-1 in Fig. 7.",
+    "page": 20,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is documented with a model card in the appendix.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "InSection6.2, westudythezero-shotgeneralizationcapabilitiesofRT-1todifficultscenariosnot present in the training dataset.",
+    "page": 23,
+    "name": "RT-1",
+    "aliases": [
+     "Robotics Transformer"
+    ],
+    "description": "RT-1 is a vision-language-action model designed for multi-task robot manipulation.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Table 9 shows the ability of RT-1, and baselines, to absorb both real and simulation data.",
+    "page": 26,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a robot manipulation model evaluated on its capability to absorb both simulation and real-world demonstration data.",
+    "is_vla": true
+   },
+   {
+    "quote": "1) SayCan with BC-Z, which uses SayCan planning algorithm with BC-Z as manipulation policy, 2) SayCan with Gato, which uses SayCan planning algorithm with Gato as manipulation policy, 3) Originally reported SayCan results, which use SayCan planning algorithm with BC-Z, but since it uses a slightly different prompt, the planning success rate is lower.",
+    "page": 28,
+    "name": "BC-Z",
+    "aliases": [],
+    "description": "BC-Z is an imitation learning baseline manipulation policy evaluated within the SayCan planning framework.",
+    "is_vla": false
+   },
+   {
+    "quote": "Due to this generalization difficulty, SayCan with Gato is not able to finish any long horizon task, and SayCan with BC-Z is able to achieve a success rate of 13%.",
+    "page": 28,
+    "name": "Gato",
+    "aliases": [],
+    "description": "Gato is a multi-task baseline model evaluated as a manipulation policy within the SayCan framework.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "The Kuka data contains all the successful examples collected in QT-Opt (Kalashnikov et al., 2018), which corresponds to 209k episodes, where the robot was indiscriminately grasping objects in a bin (see an example of a Kuka episode in Table. 10).",
+    "page": 27,
+    "name": "QT-Opt",
+    "aliases": [],
+    "description": "The QT-Opt dataset consists of 209k robotic grasping episodes collected by an RL agent on a Kuka robot.",
+    "collection": [
+     "programmatically-generated"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "With these modifications, we mix both datasets with the 2:1 (RT-1 data: Kuka data) ratio and train RT-1 to obtain the final model.",
+    "page": 27,
+    "model": "RT-1",
+    "dataset": "QT-Opt",
+    "role": "co-training"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "To answer this question, we perform a set of ablations over different design decisions in RT-1.",
+    "page": 29,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a vision-language-action model evaluated across seen and unseen tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-1 is almost an order of magnitudefasterthanGatowithasimilarnumberofparameters,butitisalsoconsiderablyslower than a ResNet-based BC-Z.",
+    "page": 30,
+    "name": "Gato",
+    "aliases": [],
+    "description": "Gato is a multi-modal generalist baseline evaluated on robot manipulation tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-1 is almost an order of magnitudefasterthanGatowithasimilarnumberofparameters,butitisalsoconsiderablyslower than a ResNet-based BC-Z.",
+    "page": 30,
+    "name": "BC-Z",
+    "aliases": [],
+    "description": "BC-Z is a ResNet-based imitation learning baseline.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

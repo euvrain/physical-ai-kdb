@@ -1,0 +1,105 @@
+[
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We run all experiments with the official OpenVLA checkpoint (Kim et al., 2024) pretrained on the OXE dataset (Collaboration et al., 2023).",
+    "page": 6,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model fine-tuned with reinforcement learning.",
+    "is_vla": true
+   },
+   {
+    "quote": "Due to the poor performance of this checkpoint on our benchmark, we warm it up with 140 demonstration trajectories gathered by Octo-Small (Team et al., 2024) and a motion planner (see Sec. A.2).",
+    "page": 6,
+    "name": "Octo-Small",
+    "aliases": [],
+    "description": "Octo-Small is a robotic policy model used with a motion planner to gather warm-up demonstration trajectories.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We run all experiments with the official OpenVLA checkpoint (Kim et al., 2024) pretrained on the OXE dataset (Collaboration et al., 2023).",
+    "page": 6,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE",
+     "OXE dataset"
+    ],
+    "description": "The Open X-Embodiment dataset is used for pretraining the official OpenVLA checkpoint.",
+    "collection": [
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We run all experiments with the official OpenVLA checkpoint (Kim et al., 2024) pretrained on the OXE dataset (Collaboration et al., 2023).",
+    "page": 6,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Specifically, we apply LoRA modules with rank r = 32 to all linear layers in the OpenVLA model, while fully fine-tuning the value head.",
+    "page": 17,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model adapted across its linear layers using LoRA.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "To evaluate the robustness of our conclusions with stronger architectures, we additionally test with OpenVLA-OFT (Kim et al., 2025), which enhance OpenVLA with action chunking.",
+    "page": 21,
+    "name": "OpenVLA-OFT",
+    "aliases": [],
+    "description": "OpenVLA-OFT is a vision-language-action model that enhances OpenVLA with action chunking.",
+    "is_vla": true
+   },
+   {
+    "quote": "To evaluate the robustness of our conclusions with stronger architectures, we additionally test with OpenVLA-OFT (Kim et al., 2025), which enhance OpenVLA with action chunking.",
+    "page": 21,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model enhanced by OpenVLA-OFT with action chunking.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

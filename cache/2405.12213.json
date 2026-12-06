@@ -1,0 +1,210 @@
+[
+ {
+  "models": [
+   {
+    "quote": "Our primary contribution is Octo, a transformer-based policy pretrained on the largest robot manipulation dataset to date: 800k robot demonstrations from the Open X-Embodiment dataset [67].",
+    "page": 2,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is an open-source generalist robot manipulation policy based on a transformer architecture and diffusion action decoding.",
+    "is_vla": true
+   },
+   {
+    "quote": "For example, the GNM model [80] generalizes across different robotic navigation scenarios, the RoboCat model [9] handles different robot embodiments for goal-conditioned tasks, and the RT-X model [67] performs language-conditioned manipulation across five robot embodiments.",
+    "page": 2,
+    "name": "GNM",
+    "aliases": [],
+    "description": "GNM is a robotic foundation model designed to generalize across diverse navigation scenarios.",
+    "is_vla": false
+   },
+   {
+    "quote": "For example, the GNM model [80] generalizes across different robotic navigation scenarios, the RoboCat model [9] handles different robot embodiments for goal-conditioned tasks, and the RT-X model [67] performs language-conditioned manipulation across five robot embodiments.",
+    "page": 2,
+    "name": "RoboCat",
+    "aliases": [],
+    "description": "RoboCat is a multi-embodiment policy capable of controlling various robots on goal-conditioned tasks.",
+    "is_vla": false
+   },
+   {
+    "quote": "For example, the GNM model [80] generalizes across different robotic navigation scenarios, the RoboCat model [9] handles different robot embodiments for goal-conditioned tasks, and the RT-X model [67] performs language-conditioned manipulation across five robot embodiments.",
+    "page": 2,
+    "name": "RT-X",
+    "aliases": [],
+    "description": "RT-X is a generalist manipulation policy trained to execute language-conditioned tasks across multiple robot embodiments.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Octo is trained on the Open X-Embodiment dataset [67], a recent effort that pooled many of these aforementioned robot datasets.",
+    "page": 3,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "Open-X"
+    ],
+    "description": "Open X-Embodiment is a large multi-robot dataset created by aggregating diverse manipulation datasets from multiple institutions and embodiments.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "Our primary contribution is Octo, a transformer-based policy pretrained on the largest robot manipulation dataset to date: 800k robot demonstrations from the Open X-Embodiment dataset [67].",
+    "page": 2,
+    "model": "Octo",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We introduced Octo, a large transformer-based policy pretrained on the largest robot manipulation dataset to date, 800k robot trajectories.",
+    "page": 8,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a transformer-based generalist robot policy pretrained on 800k robot trajectories to predict diffusion-based continuous actions from language instructions or goal images.",
+    "is_vla": true
+   },
+   {
+    "quote": "We trained two variants of our model: Octo-Small with a transformer backbone that mirrors the size of a ViT-S, and Octo-Base with a transformer backbone that mirrors the size of a ViT-B [22].",
+    "page": 5,
+    "name": "Octo-Small",
+    "aliases": [],
+    "description": "Octo-Small is a 27M parameter variant of Octo whose transformer backbone mirrors the size of a ViT-S.",
+    "is_vla": true
+   },
+   {
+    "quote": "We trained two variants of our model: Octo-Small with a transformer backbone that mirrors the size of a ViT-S, and Octo-Base with a transformer backbone that mirrors the size of a ViT-B [22].",
+    "page": 5,
+    "name": "Octo-Base",
+    "aliases": [],
+    "description": "Octo-Base is a 93M parameter variant of Octo whose transformer backbone mirrors the size of a ViT-B.",
+    "is_vla": true
+   },
+   {
+    "quote": "We compare Octo models of three different sizes following the ladder of common vision transformer models [97]: Octo-Tiny (10M), Octo-Small (27M), and Octo-Base (93M).",
+    "page": 8,
+    "name": "Octo-Tiny",
+    "aliases": [],
+    "description": "Octo-Tiny is a 10M parameter variant of the Octo generalist robot policy.",
+    "is_vla": true
+   },
+   {
+    "quote": "Similar to Octo, RT-1-X is pretrained on the Open X-Embodiment robot dataset and aims to control multiple robots zero-shot, thus providing a natural point of comparison.",
+    "page": 6,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT-1-X is a generalist robot policy pretrained on the Open X-Embodiment dataset to control multiple robots zero-shot.",
+    "is_vla": true
+   },
+   {
+    "quote": "We also compare the zero-shot capabilities of Octo to RT-2-X, a 55 billion parameter vision-language model finetuned on the Open X-Embodiment dataset to produce robot actions.",
+    "page": 6,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a 55B parameter vision-language model finetuned on the Open X-Embodiment dataset to output robot actions.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Octo is trained on the most diverse cross-embodied robot dataset to date, a mix of 25 datasets that we manually curated from the Open X-Embodiment dataset [67] (see Section III-B).",
+    "page": 7,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE",
+     "Open X-Embodiment dataset"
+    ],
+    "description": "Open X-Embodiment is a diverse cross-embodiment robot dataset curated from multiple robotic manipulation datasets.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "Octo is trained on the most diverse cross-embodied robot dataset to date, a mix of 25 datasets that we manually curated from the Open X-Embodiment dataset [67] (see Section III-B).",
+    "page": 7,
+    "model": "Octo",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "Similar to Octo, RT-1-X is pretrained on the Open X-Embodiment robot dataset and aims to control multiple robots zero-shot, thus providing a natural point of comparison.",
+    "page": 6,
+    "model": "RT-1-X",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "We also compare the zero-shot capabilities of Octo to RT-2-X, a 55 billion parameter vision-language model finetuned on the Open X-Embodiment dataset to produce robot actions.",
+    "page": 6,
+    "model": "RT-2-X",
+    "dataset": "Open X-Embodiment",
+    "role": "fine-tuning"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We evaluate Octo on 9 real robot setups across 4 institutions in zero-shot and finetuning scenarios.",
+    "page": 16,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is evaluated on multiple real robot setups in both zero-shot and fine-tuning evaluations.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Our finetuning dataset is composed of 100 human demonstrations from the FMB dataset [53].",
+    "page": 16,
+    "name": "FMB",
+    "aliases": [],
+    "description": "The FMB dataset contains human demonstrations for robot manipulation tasks.",
+    "collection": [
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Since Octo was only pre-trained with single-arm robot data, we re-initialize a new action head that maps to the 14-dimensional action space of ALOHA (2x 6 joint positions + 2x gripper position).",
+    "page": 17,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot policy pretrained on single-arm robot manipulation data and adaptable to new action spaces.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

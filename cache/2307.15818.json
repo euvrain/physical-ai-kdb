@@ -1,0 +1,242 @@
+[
+ {
+  "models": [
+   {
+    "quote": "Our main contribution is RT-2, a family of models derived from fine-tuning large vision-language models trained on web-scale data to directly act as generalizable and semantically aware robotic policies.",
+    "page": 3,
+    "name": "RT-2",
+    "aliases": [
+     "Robotics Transformer 2"
+    ],
+    "description": "RT-2 is a family of vision-language-action models created by fine-tuning vision-language models on web data and robot trajectories to directly output robot actions.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "One important distinction between RT-2 and standard VLMs is that RT-2 is required to output valid action tokens for execution on the real robot.",
+    "page": 6,
+    "name": "RT-2",
+    "aliases": [
+     "Robotic Transformer 2"
+    ],
+    "description": "RT-2 is a family of vision-language-action models that adapt pretrained vision-language models to directly output discrete robot actions.",
+    "is_vla": true
+   },
+   {
+    "quote": "We train two specific instantiations of RT-2 that leverage pre-trained VLMs: (1) RT-2-PaLI-X is built from 5B and 55B PaLI-X (Chen et al., 2023a), and (2) RT-2-PaLM-E is built from 12B PaLM-E (Driess et al., 2023).",
+    "page": 7,
+    "name": "RT-2-PaLI-X",
+    "aliases": [
+     "RT-2-PaLI-X-5B",
+     "RT-2-PaLI-X-55B"
+    ],
+    "description": "RT-2-PaLI-X is an instantiation of RT-2 fine-tuned from 5B and 55B parameter PaLI-X vision-language models.",
+    "is_vla": true
+   },
+   {
+    "quote": "We will refer to vision-language-action versions of these models as RT-2-PaLI-X and RT-2-PaLM-E.",
+    "page": 5,
+    "name": "RT-2-PaLM-E",
+    "aliases": [
+     "RT-2-PaLM-E-12B"
+    ],
+    "description": "RT-2-PaLM-E is an instantiation of RT-2 fine-tuned from the 12B parameter PaLM-E vision-language model.",
+    "is_vla": true
+   },
+   {
+    "quote": "To compare against a state-of-the-art policy, we use RT-1 (Brohan et al., 2022), a 35M parameter transformer-based model.",
+    "page": 7,
+    "name": "RT-1",
+    "aliases": [
+     "Robotic Transformer 1"
+    ],
+    "description": "RT-1 is a 35M parameter transformer-based robot manipulation policy used as a baseline.",
+    "is_vla": true
+   },
+   {
+    "quote": "To compare against other architectures for using VLMs, we use MOO (Stone et al., 2023), which uses a VLM to create an additional image channel for a semantic map, which is then fed into an RT-1 backbone.",
+    "page": 7,
+    "name": "MOO",
+    "aliases": [],
+    "description": "MOO is a baseline architecture that uses a vision-language model to generate a semantic map channel that is passed to an RT-1 backbone.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "First, we experiment with our RT-2-PaLI-X model to determine various emergent capabilities transferred from vision-language concepts.",
+    "page": 9,
+    "name": "RT-2-PaLI-X",
+    "aliases": [],
+    "description": "RT-2-PaLI-X is a vision-language-action model built by combining PaLI-X with robotic data.",
+    "is_vla": true
+   },
+   {
+    "quote": "We then presented two instantiations of VLAs based on PaLM-E and PaLI-X, which we call RT-2-PaLM-E and RT-2-PaLI-X.",
+    "page": 11,
+    "name": "RT-2-PaLM-E",
+    "aliases": [],
+    "description": "RT-2-PaLM-E is a vision-language-action model instantiated using the PaLM-E vision-language model.",
+    "is_vla": true
+   },
+   {
+    "quote": "To quantify these emergent capabilities, we take the top two baselines from the previous evaluations, RT-1 and VC-1, and compare them against our two models: RT-2-PaLI-X and RT-2-PaLM-E.",
+    "page": 9,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a baseline robotic model evaluated in comparison with RT-2.",
+    "is_vla": true
+   },
+   {
+    "quote": "To quantify these emergent capabilities, we take the top two baselines from the previous evaluations, RT-1 and VC-1, and compare them against our two models: RT-2-PaLI-X and RT-2-PaLM-E.",
+    "page": 9,
+    "name": "VC-1",
+    "aliases": [],
+    "description": "VC-1 is a baseline visual representation model evaluated on emergent robotic capabilities.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "When co-fine-tuning RT-2-PaLI-X, we do not use the Episodic WebLI dataset described by Chen et al. (2023a).",
+    "page": 19,
+    "name": "RT-2-PaLI-X",
+    "aliases": [
+     "RT-2-PaLI-X"
+    ],
+    "description": "RT-2-PaLI-X is a vision-language-action model co-fine-tuned on web and robotic data without Episodic WebLI.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-2-PaLM-E weights the robotics dataset to be about 66% of the training mixture.",
+    "page": 20,
+    "name": "RT-2-PaLM-E",
+    "aliases": [
+     "RT-2-PaLM-E"
+    ],
+    "description": "RT-2-PaLM-E is a vision-language-action model trained with the robotics dataset set to about 66% of the training mixture.",
+    "is_vla": true
+   },
+   {
+    "quote": "The model does not use VLM-based pre-training so it provides an important data point demonstrating whether VLM-based pre-training matters.",
+    "page": 20,
+    "name": "RT-1",
+    "aliases": [
+     "Robotics Transformer 1"
+    ],
+    "description": "RT-1 is a transformer-based baseline model for robotic control that does not use vision-language model pretraining.",
+    "is_vla": true
+   },
+   {
+    "quote": "VC-1 Majumdar et al. (2023a) is a visual foundation model that uses pre-trained visual representations specifically designed for robotics tasks.",
+    "page": 20,
+    "name": "VC-1",
+    "aliases": [],
+    "description": "VC-1 is a visual foundation model providing pretrained representations designed for robotics tasks.",
+    "is_vla": false
+   },
+   {
+    "quote": "Both VC-1 and R3M test different state-of-the-art representation learning methods as an alternative to using a VLM.",
+    "page": 20,
+    "name": "R3M",
+    "aliases": [],
+    "description": "R3M is a visual-language representation learning method trained on human activity data to support policy training.",
+    "is_vla": false
+   },
+   {
+    "quote": "This baseline corresponds to a situation where a VLM is used as a separate module that enhances perception but its representations are not used for policy learning.",
+    "page": 20,
+    "name": "MOO",
+    "aliases": [],
+    "description": "MOO is an object-centric baseline that uses a vision-language model to specify objects of interest as a colored pixel for an end-to-end policy.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "For RT-2-PaLI-X-55B, we use learning rate 1e-3 and batch size 2048 and co-fine-tune the model for 80K gradient steps whereas for RT-2-PaLI-X-5B, we use the same learning rate and batch size and co-fine-tune the model for 270K gradient steps.",
+    "page": 21,
+    "name": "RT-2-PaLI-X-55B",
+    "aliases": [],
+    "description": "RT-2-PaLI-X-55B is a vision-language-action model co-fine-tuned from the pre-trained PaLI-X 55B model.",
+    "is_vla": true
+   },
+   {
+    "quote": "For RT-2-PaLI-X-55B, we use learning rate 1e-3 and batch size 2048 and co-fine-tune the model for 80K gradient steps whereas for RT-2-PaLI-X-5B, we use the same learning rate and batch size and co-fine-tune the model for 270K gradient steps.",
+    "page": 21,
+    "name": "RT-2-PaLI-X-5B",
+    "aliases": [],
+    "description": "RT-2-PaLI-X-5B is a vision-language-action model co-fine-tuned from the pre-trained PaLI-X 5B model.",
+    "is_vla": true
+   },
+   {
+    "quote": "For RT-2-PaLM-E-12B, we use learning rate 4e-4 and batch size 512 to co-fine-tune the model for 1M gradient steps.",
+    "page": 21,
+    "name": "RT-2-PaLM-E-12B",
+    "aliases": [],
+    "description": "RT-2-PaLM-E-12B is a vision-language-action model co-fine-tuned from the pre-trained PaLM-E 12B model.",
+    "is_vla": true
+   },
+   {
+    "quote": "For RT-2-PaLI-3B model used for Language-Table results in Table 1, we use learning rate 1e-3 and batch size 128 to co-fine-tune the model for 300K gradient steps.",
+    "page": 21,
+    "name": "RT-2-PaLI-3B",
+    "aliases": [],
+    "description": "RT-2-PaLI-3B is a vision-language-action model co-fine-tuned from the PaLI 3B model for Language-Table.",
+    "is_vla": true
+   },
+   {
+    "quote": "The PaLM-E model is based on a decoder-only LLM that projects robot data such as images and text into the language token space and outputs text such as high-level plans.",
+    "page": 21,
+    "name": "PaLM-E",
+    "aliases": [],
+    "description": "PaLM-E is an embodied multimodal model based on a decoder-only LLM that outputs high-level plans.",
+    "is_vla": false
+   },
+   {
+    "quote": "We find that RT-2 performs 2x to 3x better than RT-1 on these new instructions, without any additional robotic demonstrations.",
+    "page": 24,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a robotic model evaluated as a baseline against RT-2.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

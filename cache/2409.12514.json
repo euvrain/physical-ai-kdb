@@ -1,0 +1,130 @@
+[
+ {
+  "models": [
+   {
+    "quote": "To better distinguish the model sizes, we categorized TinyVLA into three sizes based on the scale of the multimodal model: TinyVLA-S (Small), TinyVLA-B (Base) and TinyVLA-H (Huge).",
+    "page": 3,
+    "name": "TinyVLA",
+    "aliases": [],
+    "description": "TinyVLA is categorized into three model sizes based on the scale of the multimodal model.",
+    "is_vla": true
+   },
+   {
+    "quote": "To better distinguish the model sizes, we categorized TinyVLA into three sizes based on the scale of the multimodal model: TinyVLA-S (Small), TinyVLA-B (Base) and TinyVLA-H (Huge).",
+    "page": 3,
+    "name": "TinyVLA-S",
+    "aliases": [],
+    "description": "TinyVLA-S is the small variant of TinyVLA.",
+    "is_vla": true
+   },
+   {
+    "quote": "To better distinguish the model sizes, we categorized TinyVLA into three sizes based on the scale of the multimodal model: TinyVLA-S (Small), TinyVLA-B (Base) and TinyVLA-H (Huge).",
+    "page": 3,
+    "name": "TinyVLA-B",
+    "aliases": [],
+    "description": "TinyVLA-B is the base-sized variant of TinyVLA.",
+    "is_vla": true
+   },
+   {
+    "quote": "To better distinguish the model sizes, we categorized TinyVLA into three sizes based on the scale of the multimodal model: TinyVLA-S (Small), TinyVLA-B (Base) and TinyVLA-H (Huge).",
+    "page": 3,
+    "name": "TinyVLA-H",
+    "aliases": [],
+    "description": "TinyVLA-H is the huge variant of TinyVLA.",
+    "is_vla": true
+   },
+   {
+    "quote": "We compare our approach with the Diffusion Policy [3].",
+    "page": 3,
+    "name": "Diffusion Policy",
+    "aliases": [
+     "DP"
+    ],
+    "description": "Diffusion Policy is a baseline method evaluated in the experiments.",
+    "is_vla": false
+   },
+   {
+    "quote": "We evaluated our method against Diffusion Policy (DP) [3], Multimodal Diffusion [38] and OpenVLA [10].",
+    "page": 4,
+    "name": "Multimodal Diffusion",
+    "aliases": [],
+    "description": "Multimodal Diffusion is a multi-task baseline evaluated on the real-world robot setup.",
+    "is_vla": false
+   },
+   {
+    "quote": "We evaluated our method against Diffusion Policy (DP) [3], Multimodal Diffusion [38] and OpenVLA [10].",
+    "page": 4,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a state-of-the-art vision-language-action baseline compared in the experiments.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "In contrast, TinyVLA demonstrates a certain degree of robustness in handling view generalization.",
+    "page": 5,
+    "name": "TinyVLA",
+    "aliases": [],
+    "description": "TinyVLA is a lightweight vision-language-action model that combines a pretrained multimodal model with a diffusion policy head.",
+    "is_vla": true
+   },
+   {
+    "quote": "As shown in Table III, while the Diffusion Policy excels in the PlaceTennisBag task, our TinyVLA-H model achieved an average success rate of 44.5%, surpassing the Diffusion Policy’s 38.2%.",
+    "page": 5,
+    "name": "TinyVLA-H",
+    "aliases": [],
+    "description": "TinyVLA-H is a larger variant of the TinyVLA vision-language-action model.",
+    "is_vla": true
+   },
+   {
+    "quote": "Notably, the OpenVLA fails in every trial.",
+    "page": 5,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action model evaluated as a baseline.",
+    "is_vla": true
+   },
+   {
+    "quote": "In Figure 5, we compare the view generalization capabilities of TinyVLA and Diffusion Policy.",
+    "page": 5,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is a visuomotor policy baseline that generates actions via diffusion.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We suspect this is because OpenVLAispre-trainedontheOpenXdataset,whichconsists entirely of single-arm robot data, making it ineffective when applied to bimanual robots.",
+    "page": 5,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OpenX"
+    ],
+    "description": "Open X-Embodiment is a multi-robot dataset consisting of single-arm manipulation data.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We suspect this is because OpenVLAispre-trainedontheOpenXdataset,whichconsists entirely of single-arm robot data, making it ineffective when applied to bimanual robots.",
+    "page": 5,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ }
+]

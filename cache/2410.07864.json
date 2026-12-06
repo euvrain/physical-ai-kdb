@@ -1,0 +1,229 @@
+[
+ {
+  "models": [
+   {
+    "quote": "In this paper, we present the Robotics Diffusion Transformer (RDT), a pioneering diffusion foundation model for bimanual manipulation.",
+    "page": 1,
+    "name": "RDT-1B",
+    "aliases": [
+     "RDT",
+     "Robotics Diffusion Transformer"
+    ],
+    "description": "RDT is a 1.2B-parameter diffusion foundation model developed for language-conditioned bimanual robotic manipulation.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Ghosh et al. (2023) pre-train a Transformer-based diffusion policy on a subset of OpenX-Embodiment (Collaboration et al., 2023) dataset (25 datasets), with up to 93M parameters.",
+    "page": 3,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OpenX-Embodiment"
+    ],
+    "description": "OpenX-Embodiment is a multi-robot dataset containing trajectories across various robotic embodiments.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We scale the size of RDT up to 1.2B parameters, establishing it as the currently largest diffusion-based robotic foundation model.",
+    "page": 8,
+    "name": "RDT",
+    "aliases": [
+     "Robotics Diffusion Transformer"
+    ],
+    "description": "RDT is a 1.2B-parameter diffusion-based robotic foundation model designed for multi-modal manipulation.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "In this paper, we tackled the challenges of data scarcity and increased manipulation complexity in generalizable bimanual manipulation by developing the Robotics Diffusion Transformer (RDT), a diffusion-based foundation model for language-conditioned visuomotor imitation learning.",
+    "page": 10,
+    "name": "Robotics Diffusion Transformer",
+    "aliases": [
+     "RDT"
+    ],
+    "description": "Robotics Diffusion Transformer is a diffusion-based foundation model for language-conditioned visuomotor imitation learning in bimanual manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "ACT is a state-of-the-art method in bimanual manipulation, which uses VAE to model the action distribution.",
+    "page": 9,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is a bimanual manipulation policy that uses a VAE to model the action distribution.",
+    "is_vla": false
+   },
+   {
+    "quote": "OpenVLA is the largest open-source foundation model (7B), employing the discretization modeling.",
+    "page": 9,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a 7B-parameter vision-language-action model based on action discretization.",
+    "is_vla": true
+   },
+   {
+    "quote": "Octo is a diffusion-based foundation model, and its largest version has only 93M parameters.",
+    "page": 9,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a diffusion-based robot foundation model.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [
+   {
+    "quote": "RT-1 Dataset (Brohan et al., 2022) is a large diversve dataset including 130K trajectories with multiple tasks, objects and environments.",
+    "page": 20,
+    "name": "RT-1 Dataset",
+    "aliases": [
+     "RT-1"
+    ],
+    "description": "RT-1 Dataset is a robot manipulation dataset consisting of 130k trajectories across diverse tasks, objects, and environments.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "DROID (Khazatsky et al., 2024) is a large-scale multi-task dataset with 76K trajectories and 564 scenes.",
+    "page": 20,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is a large-scale multi-task robotic manipulation dataset with 76k trajectories collected across 564 scenes.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [
+     "franka-panda"
+    ],
+    "tasks": []
+   },
+   {
+    "quote": "RH20T (Fang et al., 2023) is a comprehensive dataset covering 110K trajectories and 140 tasks.",
+    "page": 20,
+    "name": "RH20T",
+    "aliases": [],
+    "description": "RH20T is a multi-task dataset containing 110k trajectories across 140 tasks.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Our model is deployed and evaluated on the Cobot Mobile ALOHA, a robot using the Mobile ALOHA system design (Fu et al., 2024) and manufactured by agilex.ai.",
+    "page": 24,
+    "name": "RDT-1B",
+    "aliases": [
+     "RDT"
+    ],
+    "description": "RDT-1B is a robotics diffusion model evaluated and deployed on the dual-arm Cobot Mobile ALOHA platform.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We have borrowed 3 tasks (140 episodes in total) from the open-source Songling dataset (Wang et al., 2024).",
+    "page": 21,
+    "name": "Songling dataset",
+    "aliases": [
+     "Songling"
+    ],
+    "description": "The Songling dataset is an open-source robotic dataset from which several manipulation tasks were sourced.",
+    "collection": [
+     "human-collected"
+    ],
+    "embodiments": [
+     "aloha"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "The model is pre-trained and finetuned on 48 H100 80GB GPUs for 1M steps and 130K steps, respectively.",
+    "page": 25,
+    "name": "RDT-1B",
+    "aliases": [
+     "RDT"
+    ],
+    "description": "RDT-1B is a 1.2B-parameter diffusion-based policy model pre-trained and fine-tuned on multi-modal inputs.",
+    "is_vla": true
+   },
+   {
+    "quote": "We directly employed the same architecture and hyper-parameters of ACT as that in the original paper (Fu et al., 2024), except for the hyper-parameters in Table 11.",
+    "page": 25,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is an action chunking with transformers baseline policy.",
+    "is_vla": false
+   },
+   {
+    "quote": "Concretely, we adhere to the same hyper-parameters claimed in Kim et al. (2024) for fine-tuning via LoRA (Hu et al., 2021) as detailed in Table 12.",
+    "page": 26,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model fine-tuned using LoRA for bimanual manipulation evaluation.",
+    "is_vla": true
+   },
+   {
+    "quote": "We utilize the official implementation available at https://github.com/octo-models/octo and the most comprehensive pre-trained model, octo-base-1.5, hosted at https://huggingface.co/rail-berkeley/octo-base-1.5.",
+    "page": 26,
+    "name": "Octo",
+    "aliases": [
+     "octo-base-1.5"
+    ],
+    "description": "Octo is an open-source generalist robot policy whose octo-base-1.5 checkpoint is evaluated as a baseline.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "models": [
+   {
+    "quote": "We show that a high-capacity model trained on this data, which we call RT-X, exhibits positive transfer and improves the capabilities of multiple robots by leveraging experience from other platforms.",
+    "page": 2,
+    "name": "RT-X",
+    "aliases": [],
+    "description": "RT-X is a robot policy trained across diverse robot platforms to achieve positive transfer across embodiments.",
+    "is_vla": false
+   },
+   {
+    "quote": "RT-1 [8] is a 35M parameter network built on a Transformer architecture [118] and designed for robotic control, as shown in Fig. 3.",
+    "page": 4,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a 35M-parameter Transformer-based policy designed for language-conditioned robotic control.",
+    "is_vla": false
+   },
+   {
+    "quote": "RT-2 [9] is a family of large vision-language-action models (VLAs) trained on Internet-scale vision and language data along with robotic control data.",
+    "page": 4,
+    "name": "RT-2",
+    "aliases": [],
+    "description": "RT-2 is a family of vision-language-action models that represent robot actions as text tokens within a vision-language model backbone.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-1-X and RT-2-X both take images and a text instruction as input and output discretized end-effector actions.",
+    "page": 4,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT-1-X processes images and text instructions through an EfficientNet and Transformer architecture to output discretized actions.",
+    "is_vla": false
+   },
+   {
+    "quote": "RT-1-X and RT-2-X both take images and a text instruction as input and output discretized end-effector actions.",
+    "page": 4,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X builds on a vision-language model backbone to output discretized end-effector actions from images and natural language instructions.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "The Open X-Embodiment Dataset contains 1M+ real robot trajectories spanning 22 robot embodiments, from single robot arms to bi-manual robots and quadrupeds.",
+    "page": 3,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "Open X-Embodiment Dataset",
+     "OXE"
+    ],
+    "description": "The Open X-Embodiment Dataset aggregates over one million real robot trajectories across 22 different robot embodiments.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "RT-1 and RT-1-X have the same network architecture.",
+    "page": 5,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT-1-X shares its network architecture with RT-1 and is trained on multi-robot data.",
+    "is_vla": false
+   },
+   {
+    "quote": "To assess transfer between embodiments, we evaluate the RT-2-X model on out-of-distribution skills.",
+    "page": 6,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a vision-language-action model trained across multiple robot embodiments.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-1 and RT-1-X have the same network architecture.",
+    "page": 5,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a transformer-based robot manipulation policy model.",
+    "is_vla": false
+   },
+   {
+    "quote": "We first conduct the same evaluation of generalization properties as proposed in [9], testing for the ability to manipulate unseen objects in unseen environments and against unseen backgrounds.",
+    "page": 6,
+    "name": "RT-2",
+    "aliases": [],
+    "description": "RT-2 is a vision-language-action model evaluated on out-of-distribution generalization tasks.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We presented a consolidated dataset that combines data from 22 robotic embodiments collected through a collaboration between 21 institutions, demonstrating 527 skills (160266 tasks).",
+    "page": 6,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a multi-robot dataset aggregating demonstration data across 22 robotic embodiments.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "For all experiments, the models are co-trained on the full X-embodiment dataset.",
+    "page": 5,
+    "model": "RT-1-X",
+    "dataset": "Open X-Embodiment",
+    "role": "co-training"
+   },
+   {
+    "quote": "For all experiments, the models are co-trained on the full X-embodiment dataset.",
+    "page": 5,
+    "model": "RT-2-X",
+    "dataset": "Open X-Embodiment",
+    "role": "co-training"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

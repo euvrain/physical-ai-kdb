@@ -1,0 +1,1074 @@
+[
+ {
+  "models": [
+   {
+    "quote": "We present SpatialVLA, a spatial-enhanced vision-language-action model that is trained on 1.1 Million real robot episodes.",
+    "page": 1,
+    "name": "SpatialVLA",
+    "aliases": [],
+    "description": "SpatialVLA is a spatial-enhanced vision-language-action model trained on 1.1 million real robot episodes.",
+    "is_vla": true
+   },
+   {
+    "quote": "Notably, Octo [48] proposes a flexible transformer-based architecture to unify different configurations in Open X-Embodiment (OXE) dataset [13], and the trained policy can solve a variety of in-domain tasks in zero-shot and achieves strong performance in the new embodiment after fine-tuning.",
+    "page": 2,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a transformer-based generalist policy trained on the Open X-Embodiment dataset.",
+    "is_vla": false
+   },
+   {
+    "quote": "With the same cross-embodiment robot datasets, RDT [39] pre-trains a 1.2B-parameter diffusion-based generalist model and fine-tunes it for complex bimanual manipulation.",
+    "page": 2,
+    "name": "RDT",
+    "aliases": [],
+    "description": "RDT is a 1.2B-parameter diffusion-based generalist model pretrained on cross-embodiment robot datasets.",
+    "is_vla": false
+   },
+   {
+    "quote": "Moreover, HPT [65] proposes a modular architecture to align data across heterogeneous embodiments into a shared representation via embodiment-specific stem module, embracing the heterogeneity in data through pre-training.",
+    "page": 2,
+    "name": "HPT",
+    "aliases": [],
+    "description": "HPT is a generalist robot policy that uses a modular architecture with embodiment-specific stem modules to align data across heterogeneous embodiments.",
+    "is_vla": false
+   },
+   {
+    "quote": "As a pioneer, RT-2 [7] fine-tune VLM PaLI-X [11] on both large-scale vision-language data and robot demonstration data via autoregressive next token prediction, where robot actions are discretized into 256 bins and represented as separate tokens analogous to text tokens.",
+    "page": 2,
+    "name": "RT-2",
+    "aliases": [],
+    "description": "RT-2 is a vision-language-action model that fine-tunes PaLI-X on vision-language and robot demonstration data.",
+    "is_vla": true
+   },
+   {
+    "quote": "OpenVLA [30] adopts a similar action discretization approach and fine-tune Prismatic VLM [28] only on the OXE dataset [13], which consists of robot data from 22 different robot embodiments across 21 institutions.",
+    "page": 2,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model that fine-tunes Prismatic VLM on the Open X-Embodiment dataset with discretized actions.",
+    "is_vla": true
+   },
+   {
+    "quote": "CogACT [31] and TraceVLA [71] continue to fine-tune the trained OpenVLA model with the new attached diffusion action module and visual trace prompting separately.",
+    "page": 2,
+    "name": "CogACT",
+    "aliases": [],
+    "description": "CogACT fine-tunes OpenVLA with an attached diffusion action module.",
+    "is_vla": true
+   },
+   {
+    "quote": "CogACT [31] and TraceVLA [71] continue to fine-tune the trained OpenVLA model with the new attached diffusion action module and visual trace prompting separately.",
+    "page": 2,
+    "name": "TraceVLA",
+    "aliases": [],
+    "description": "TraceVLA fine-tunes OpenVLA using visual trace prompting.",
+    "is_vla": true
+   },
+   {
+    "quote": "Moreover, 3D-VLA [69] builds a generative world model on top of 3D-based LLM to perform 3D reasoning and localization, multimodal goal generation, and embodied action planning.",
+    "page": 3,
+    "name": "3D-VLA",
+    "aliases": [],
+    "description": "3D-VLA builds a generative world model on top of a 3D-based LLM for 3D reasoning, goal generation, and action planning.",
+    "is_vla": true
+   },
+   {
+    "quote": "Moreover, it is worth noting that the model only needs to generate 3 tokens for one-step robot actions rather than 7 tokens as in RT-1 [6], RT-2 [7] and OpenVLA [30], achieving in fast model inference speed.",
+    "page": 4,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a robotic policy that generates actions as 7 tokens.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "OpenVLA [30] adopts a similar action discretization approach and fine-tune Prismatic VLM [28] only on the OXE dataset [13], which consists of robot data from 22 different robot embodiments across 21 institutions.",
+    "page": 2,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is a cross-embodiment dataset containing robot data from 22 embodiments across 21 institutions.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "OpenVLA [30] adopts a similar action discretization approach and fine-tune Prismatic VLM [28] only on the OXE dataset [13], which consists of robot data from 22 different robot embodiments across 21 institutions.",
+    "page": 2,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "fine-tuning"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "At each training step, a batch of data pairs is extracted at random timesteps t 1 ,...,t B from shuffled demonstrations {ζ i ,...,ζ j }, i.e., a batch of tuple [(o t1 ,A t1 ,L i ),...,(o tB ,A tB ,L j )], and then SpatialVLA is trained with a standard auto-regressive next-token prediction objective in eq. (1).",
+    "page": 5,
+    "name": "SpatialVLA",
+    "aliases": [
+     "SpatialVLA (zero-shot)",
+     "SpatialVLA (fine-tuning)"
+    ],
+    "description": "SpatialVLA is a vision-language-action model incorporating egocentric 3D spatial representations and adaptive spatial action grids.",
+    "is_vla": true
+   },
+   {
+    "quote": "Where RT-1-X, RT-2-X, Octo, OpenVLA, HPT, TraceVLA, and RoboVLM are trained with mixtures of OXE dataset [13].",
+    "page": 6,
+    "name": "RoboVLM",
+    "aliases": [],
+    "description": "RoboVLM is a vision-language model baseline for robotic manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Where RT-1-X, RT-2-X, Octo, OpenVLA, HPT, TraceVLA, and RoboVLM are trained with mixtures of OXE dataset [13].",
+    "page": 6,
+    "name": "TraceVLA",
+    "aliases": [],
+    "description": "TraceVLA is a vision-language-action baseline model trained on Open X-Embodiment data mixtures.",
+    "is_vla": true
+   },
+   {
+    "quote": "We compare our model with the latest state-of-the-art generalist manipulation policies, including RT-1 [6], RT-1-X [13], RT-2-X [13], Octo [48], OpenVLA [30], HPT [65], TraceVLA [71], and RoboVLM [32].",
+    "page": 6,
+    "name": "HPT",
+    "aliases": [],
+    "description": "HPT is a generalist manipulation baseline evaluated in SimplerEnv.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "The SpatialVLA model is pre-trained with 1.1 Million real-robot demonstrations from the OXE [13] and RH20T dataset [18] on a cluster of 64 A100 GPUs for 10 days, using a batch size of 2048.",
+    "page": 5,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "OXE is a multi-robot dataset of real-robot demonstrations used for pre-training.",
+    "collection": [
+     "teleoperation",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "The SpatialVLA model is pre-trained with 1.1 Million real-robot demonstrations from the OXE [13] and RH20T dataset [18] on a cluster of 64 A100 GPUs for 10 days, using a batch size of 2048.",
+    "page": 5,
+    "name": "RH20T",
+    "aliases": [],
+    "description": "RH20T is a real-robot demonstration dataset used alongside OXE to pre-train SpatialVLA.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "Moreover, as discussed in OpenVLA [30], DROID dataset [29] are removed from the data mixture for the final third of pre-training to improve the quality of the pre-trained SpatialVLA model.",
+    "page": 5,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is a demonstration dataset that was removed from the training mixture during the final third of pre-training.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "The SpatialVLA model is pre-trained with 1.1 Million real-robot demonstrations from the OXE [13] and RH20T dataset [18] on a cluster of 64 A100 GPUs for 10 days, using a batch size of 2048.",
+    "page": 5,
+    "model": "SpatialVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "The SpatialVLA model is pre-trained with 1.1 Million real-robot demonstrations from the OXE [13] and RH20T dataset [18] on a cluster of 64 A100 GPUs for 10 days, using a batch size of 2048.",
+    "page": 5,
+    "model": "SpatialVLA",
+    "dataset": "RH20T",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": [
+   {
+    "model": "Diffusion Policy",
+    "page": 8,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "78.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 8,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "92.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 8,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "68.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 8,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "50.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 8,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "72.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 8,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "78.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 8,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "85.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 8,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "84.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 8,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "51.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 8,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "75.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 8,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "84.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 8,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "88.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 8,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "79.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 8,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "53.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 8,
+    "row_label": "OpenVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "76.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA",
+    "page": 8,
+    "row_label": "TraceVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "84.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA",
+    "page": 8,
+    "row_label": "TraceVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "85.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA",
+    "page": 8,
+    "row_label": "TraceVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "75.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA",
+    "page": 8,
+    "row_label": "TraceVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "54.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "TraceVLA",
+    "page": 8,
+    "row_label": "TraceVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "74.8",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA",
+    "page": 8,
+    "row_label": "SpatialVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "88.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA",
+    "page": 8,
+    "row_label": "SpatialVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "89.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA",
+    "page": 8,
+    "row_label": "SpatialVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "78.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA",
+    "page": 8,
+    "row_label": "SpatialVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "55.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "SpatialVLA",
+    "page": 8,
+    "row_label": "SpatialVLAfine-tuned",
+    "column_header": "SR(↑)",
+    "value": "78.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   }
+  ]
+ },
+ {
+  "models": [
+   {
+    "quote": "SpatialVLA is pre-trained on OXE and RH20T, but the variable quality of OXE data can hinder training.",
+    "page": 10,
+    "name": "SpatialVLA",
+    "aliases": [],
+    "description": "SpatialVLA is a robot policy trained on multi-robot datasets.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [
+   {
+    "quote": "SpatialVLA is pre-trained on OXE and RH20T, but the variable quality of OXE data can hinder training.",
+    "page": 10,
+    "model": "SpatialVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "SpatialVLA is pre-trained on OXE and RH20T, but the variable quality of OXE data can hinder training.",
+    "page": 10,
+    "model": "SpatialVLA",
+    "dataset": "RH20T",
+    "role": "pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "SpatialVLA employs Paligemma2 as the backbone, consisting of Siglip Vision Tower, SpatialVLA MultiModal Projector, Gemma2Model, Vision Zoe Model, Ego3D Position Embedding MLP, and Spatial Embedding.",
+    "page": 14,
+    "name": "SpatialVLA",
+    "aliases": [],
+    "description": "SpatialVLA is a vision-language-action model built on the PaliGemma 2 backbone that explores spatial representations and adaptive action grids.",
+    "is_vla": true
+   },
+   {
+    "quote": "SpatialVLA performs well even in complex fine-grained manipulation, significantly outperforming OpenVLA [13] (72.7% vs 54.5%).",
+    "page": 16,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action baseline model.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "The hardware configuration strictly follows Bridge DATA V2 [64] specifications, particularly regarding the D435 camera’s positioning relative to the robotic arm.",
+    "page": 16,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 provides robot demonstration data and hardware specifications for WidowX robot manipulation.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": []
+   },
+   {
+    "quote": "After removing the DROID dataset in stage 2, the model is fine-tuned for 40k steps, reaching over 95% accuracy.",
+    "page": 16,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is a large-scale robot manipulation dataset included in the first stage of training.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "We extended OpenVLA’s data mixing by adding RH20T [18] and training/testing individual datasets on a real robot evaluation, down-weighting Kuka, Toto, Berkeley Fanuc Manipulation, and FMB Dataset [42].",
+    "page": 14,
+    "name": "RH20T",
+    "aliases": [],
+    "description": "RH20T is a robot dataset integrated into the multi-dataset training mixture.",
+    "collection": [
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Across all seven real-world evaluation tasks, SpatialVLA consistently demonstrated superior performance, achieving the highest success rates in task completion.",
+    "page": 18,
+    "name": "SpatialVLA",
+    "aliases": [],
+    "description": "SpatialVLA is a vision-language-action model incorporating egocentric 3D spatial representations and adaptive spatial action grids.",
+    "is_vla": true
+   },
+   {
+    "quote": "While Diffusion Policy was trained from scratch, Octo, OpenVLA and SpatialVLA were fine-tuned on the specified tasks.",
+    "page": 17,
+    "name": "Diffusion Policy",
+    "aliases": [
+     "Diffusion Policy [12]"
+    ],
+    "description": "Diffusion Policy is a robot policy trained from scratch as a baseline.",
+    "is_vla": false
+   },
+   {
+    "quote": "While Diffusion Policy was trained from scratch, Octo, OpenVLA and SpatialVLA were fine-tuned on the specified tasks.",
+    "page": 17,
+    "name": "Octo",
+    "aliases": [
+     "Octo [48]",
+     "Octo-Base"
+    ],
+    "description": "Octo is a generalist robot policy fine-tuned and evaluated across tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "While Diffusion Policy was trained from scratch, Octo, OpenVLA and SpatialVLA were fine-tuned on the specified tasks.",
+    "page": 17,
+    "name": "OpenVLA",
+    "aliases": [
+     "OpenVLA [30]"
+    ],
+    "description": "OpenVLA is an open-source vision-language-action model evaluated as a baseline.",
+    "is_vla": true
+   },
+   {
+    "quote": "For zero-shot evaluation, we benchmarked SpatialVLA against pre-trained versions of RT-1-X, Octo-Base, RoboVLM, and OpenVLA.",
+    "page": 18,
+    "name": "RT-1-X",
+    "aliases": [
+     "RT-1-X [13]"
+    ],
+    "description": "RT-1-X is a cross-embodiment vision-language-action model baseline.",
+    "is_vla": true
+   },
+   {
+    "quote": "For zero-shot evaluation, we benchmarked SpatialVLA against pre-trained versions of RT-1-X, Octo-Base, RoboVLM, and OpenVLA.",
+    "page": 18,
+    "name": "RoboVLM",
+    "aliases": [
+     "RoboVLM [32]"
+    ],
+    "description": "RoboVLM is a vision-language-action model evaluated as a baseline.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": [
+   {
+    "model": "RT-1 (begin)",
+    "page": 19,
+    "row_label": "RT-1(begin)",
+    "column_header": "#Overall Average",
+    "value": "04.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1 (15%)",
+    "page": 19,
+    "row_label": "RT-1(15%)",
+    "column_header": "#Overall Average",
+    "value": "56.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1 (converged)",
+    "page": 19,
+    "row_label": "RT-1(converged)",
+    "column_header": "#Overall Average",
+    "value": "63.3%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 19,
+    "row_label": "TraceVLA",
+    "column_header": "#Overall Average",
+    "value": "45.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 19,
+    "row_label": "RT-1-X",
+    "column_header": "#Overall Average",
+    "value": "39.6%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-2-X",
+    "page": 19,
+    "row_label": "RT-2-X",
+    "column_header": "#Overall Average",
+    "value": "64.3%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 19,
+    "row_label": "Octo-Base",
+    "column_header": "#Overall Average",
+    "value": "01.1%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 19,
+    "row_label": "OpenVLA",
+    "column_header": "#Overall Average",
+    "value": "39.8%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RoboVLM (zero-shot)",
+    "page": 19,
+    "row_label": "RoboVLM(zero-shot)",
+    "column_header": "#Overall Average",
+    "value": "46.3%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RoboVLM (fine-tuning)",
+    "page": 19,
+    "row_label": "RoboVLM(fine-tuning)",
+    "column_header": "#Overall Average",
+    "value": "51.3%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "SpatialVLA (zero-shot)",
+    "page": 19,
+    "row_label": "SpatialVLA(zero-shot)",
+    "column_header": "#Overall Average",
+    "value": "68.8%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "SpatialVLA (fine-tuning)",
+    "page": 19,
+    "row_label": "SpatialVLA(fine-tuning)",
+    "column_header": "#Overall Average",
+    "value": "70.7%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1 (Begin)",
+    "page": 19,
+    "row_label": "RT-1(Begin)",
+    "column_header": "#Overall Average",
+    "value": "06.8%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1 (15%)",
+    "page": 19,
+    "row_label": "RT-1(15%)",
+    "column_header": "#Overall Average",
+    "value": "60.2%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1 (Converged)",
+    "page": 19,
+    "row_label": "RT-1(Converged)",
+    "column_header": "#Overall Average",
+    "value": "74.6%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "HPT",
+    "page": 19,
+    "row_label": "HPT",
+    "column_header": "#Overall Average",
+    "value": "46.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "TraceVLA",
+    "page": 19,
+    "row_label": "TraceVLA",
+    "column_header": "#Overall Average",
+    "value": "42.0%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-1-X",
+    "page": 19,
+    "row_label": "RT-1-X",
+    "column_header": "#Overall Average",
+    "value": "53.4%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RT-2-X",
+    "page": 19,
+    "row_label": "RT-2-X",
+    "column_header": "#Overall Average",
+    "value": "60.7%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "Octo-Base",
+    "page": 19,
+    "row_label": "Octo-Base",
+    "column_header": "#Overall Average",
+    "value": "16.8%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "OpenVLA",
+    "page": 19,
+    "row_label": "OpenVLA",
+    "column_header": "#Overall Average",
+    "value": "27.7%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RoboVLM (zero-shot)",
+    "page": 19,
+    "row_label": "RoboVLM(zero-shot)",
+    "column_header": "#Overall Average",
+    "value": "56.3%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "RoboVLM (fine-tuning)",
+    "page": 19,
+    "row_label": "RoboVLM(fine-tuning)",
+    "column_header": "#Overall Average",
+    "value": "63.4%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "SpatialVLA (zero-shot)",
+    "page": 19,
+    "row_label": "SpatialVLA(zero-shot)",
+    "column_header": "#Overall Average",
+    "value": "71.9%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   },
+   {
+    "model": "SpatialVLA (fine-tuning)",
+    "page": 19,
+    "row_label": "SpatialVLA(fine-tuning)",
+    "column_header": "#Overall Average",
+    "value": "75.1%",
+    "metric": "success rate (%)",
+    "benchmark": "simpler",
+    "suite": "simpler",
+    "task": "manipulation",
+    "embodiment": "google-robot",
+    "perturbation": null,
+    "trials": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "The RESNET-RNN [42] uses a ResNet as the visual backbone that encodes per-step visual observations and an LSTM as the temporal backbone to process a sequence of encoded visual information.",
+    "page": 5,
+    "name": "RESNET-RNN",
+    "aliases": [],
+    "description": "RESNET-RNN is a vision-language policy network that uses a ResNet visual backbone and an LSTM temporal backbone.",
+    "is_vla": true
+   },
+   {
+    "quote": "We implement three vision-language policy networks, RESNET-RNN, RESNET-T, and VIT-T, that integrate visual, temporal, and linguistic information for LLDM.",
+    "page": 5,
+    "name": "RESNET-T",
+    "aliases": [],
+    "description": "RESNET-T is a vision-language policy network that integrates visual, temporal, and linguistic information for lifelong robot learning.",
+    "is_vla": true
+   },
+   {
+    "quote": "The VIT-T architecture [31], which is widely used in visual-language tasks, uses a Vision Transformer (ViT) as the visual backbone and a transformer decoder as the temporal backbone.",
+    "page": 6,
+    "name": "VIT-T",
+    "aliases": [],
+    "description": "VIT-T is a vision-language policy network combining a Vision Transformer visual backbone and a transformer decoder temporal backbone.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Forallexperimentsin thisstudy,weusedRESNET-TastheneuralarchitectureandevaluatedbothERandPACKNET.",
+    "page": 9,
+    "name": "ResNet-T",
+    "aliases": [
+     "RESNET-T"
+    ],
+    "description": "ResNet-T is a neural policy architecture evaluated across different lifelong learning algorithms and task orderings.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "In Section 4.4, we outlined the neural network architectures utilized in our experiments, namely RESNET-RNN, RESNET-T, and VIT-T.",
+    "page": 17,
+    "name": "RESNET-RNN",
+    "aliases": [
+     "ResNet-RNN"
+    ],
+    "description": "RESNET-RNN is a neural policy architecture evaluated in LIBERO that incorporates language embeddings with a ResNet-based image encoder and recurrent neural network.",
+    "is_vla": false
+   },
+   {
+    "quote": "In Section 4.4, we outlined the neural network architectures utilized in our experiments, namely RESNET-RNN, RESNET-T, and VIT-T.",
+    "page": 17,
+    "name": "RESNET-T",
+    "aliases": [
+     "ResNet-T"
+    ],
+    "description": "RESNET-T is a neural policy architecture evaluated in LIBERO that combines a ResNet image encoder with a transformer.",
+    "is_vla": false
+   },
+   {
+    "quote": "In Section 4.4, we outlined the neural network architectures utilized in our experiments, namely RESNET-RNN, RESNET-T, and VIT-T.",
+    "page": 17,
+    "name": "VIT-T",
+    "aliases": [
+     "ViT-T"
+    ],
+    "description": "VIT-T is a neural policy architecture evaluated in LIBERO that uses a vision transformer image encoder and a transformer policy.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Fortheneuralarchitectures,weconsider threevision-languagepolicyarchitectures: RESNET-RNN,RESNET-T,VIT-T,whichdifferinhow spatialortemporalinformationisaggregated(SeeAppendixA.1formoredetails).",
+    "page": 25,
+    "name": "ResNet-RNN",
+    "aliases": [
+     "RESNET-RNN"
+    ],
+    "description": "RESNET-RNN is a vision-language robot policy architecture that combines a ResNet visual backbone with a recurrent neural network for temporal aggregation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Fortheneuralarchitectures,weconsider threevision-languagepolicyarchitectures: RESNET-RNN,RESNET-T,VIT-T,whichdifferinhow spatialortemporalinformationisaggregated(SeeAppendixA.1formoredetails).",
+    "page": 25,
+    "name": "ResNet-T",
+    "aliases": [
+     "RESNET-T"
+    ],
+    "description": "RESNET-T is a vision-language robot policy architecture that pairs a ResNet visual backbone with a Transformer for temporal aggregation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Fortheneuralarchitectures,weconsider threevision-languagepolicyarchitectures: RESNET-RNN,RESNET-T,VIT-T,whichdifferinhow spatialortemporalinformationisaggregated(SeeAppendixA.1formoredetails).",
+    "page": 25,
+    "name": "ViT-T",
+    "aliases": [
+     "VIT-T"
+    ],
+    "description": "VIT-T is a vision-language robot policy architecture that uses a Vision Transformer alongside a Transformer temporal aggregator.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

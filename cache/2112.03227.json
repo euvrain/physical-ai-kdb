@@ -1,0 +1,64 @@
+[
+ {
+  "models": [
+   {
+    "quote": "To establish baseline performance levels, we evaluate the multi-context imitation learning (MCIL) approach that uses relabeled imitation learning to distill many reusable behaviors into a goal-directed policy [6].",
+    "page": 2,
+    "name": "MCIL",
+    "aliases": [
+     "multi-context imitation learning"
+    ],
+    "description": "MCIL is a multi-context imitation learning baseline that distills reusable behaviors into a goal-directed policy.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "CALVIN includes ∼24 hours teleoperated unstructured play data together with 20K language directives.",
+    "page": 2,
+    "name": "CALVIN",
+    "aliases": [],
+    "description": "The CALVIN dataset contains 24 hours of teleoperated play data and language instructions across four manipulation environments.",
+    "collection": [
+     "simulated-teleoperation",
+     "human-collected",
+     "teleoperation",
+     "simulated"
+    ],
+    "embodiments": [
+     "franka-panda"
+    ],
+    "tasks": [
+     "manipulation",
+     "long-horizon-manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We model the interactive agent with a general-purpose goal-reaching policy based on multi-context imitation learning (MCIL) from play data [6].",
+    "page": 6,
+    "name": "MCIL",
+    "aliases": [
+     "multicontext imitation learning",
+     "multi-context imitation learning"
+    ],
+    "description": "MCIL is a goal-reaching policy that learns language-conditioned visuomotor manipulation from unstructured play data.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

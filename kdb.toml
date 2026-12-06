@@ -1,0 +1,13 @@
+# The model server. OpenRouter with a paid model and a credit limit on the key.
+# The key is read from the environment variable named in api_key_env, never written here.
+base_url = "https://openrouter.ai/api/v1"
+model = "google/gemini-3.7-flash"
+context = 200000
+api_key_env = "OPENROUTER_API_KEY"
+
+[lake]
+# Written by `kdb lake init`. Paths are relative to this file. See kdb.toml.example for RustFS.
+catalog = "lake/catalog.ducklake"
+data_path = "lake/data/"
+team = "taylor-mcdonald"
+iri_base = "https://data.aegean.ai/vla/taylor-mcdonald/"

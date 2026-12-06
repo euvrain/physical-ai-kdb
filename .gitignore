@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+show/
+build.log
+scripts_try.py
+.env
+lake/data/media/
+build2.log

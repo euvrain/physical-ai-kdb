@@ -1,0 +1,167 @@
+[
+ {
+  "models": [
+   {
+    "quote": "For instance, OpenVLA worked well on the low-frequency BridgeV2andRT-1datasets,buthasstruggledtofitthehigher-frequency DROID dataset [39].",
+    "page": 4,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an autoregressive vision-language-action model that uses a discrete binning scheme for action tokens.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Additionally, FAST for the first time enables efficient VLA training on the recently introduced DROID dataset [38], a large-scale multitask “in-the-wild” robot manipulation dataset.",
+    "page": 2,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is a multitask robot manipulation dataset collected in diverse environments.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "For most of our experiments, we use π 0 [7], a VLA based on PaliGemma-3B [5].",
+    "page": 6,
+    "name": "π0",
+    "aliases": [
+     "pi0",
+     "pi-zero"
+    ],
+    "description": "π0 is a vision-language-action model based on the PaliGemma-3B architecture.",
+    "is_vla": true
+   },
+   {
+    "quote": "We also test with OpenVLA [39], which is built on Prismatic 7B [37].",
+    "page": 6,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model built on the Prismatic 7B backbone.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "The results show clearly that π 0 -FAST achieves high performance significantly faster.",
+    "page": 10,
+    "name": "π0-FAST",
+    "aliases": [
+     "π0 with FAST"
+    ],
+    "description": "π0-FAST is an autoregressive vision-language-action policy that achieves high task performance with fast training convergence.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [
+   {
+    "quote": "Open X-Embodiment [52], DROID [38], and BridgeV2 [60] are included in their original form.",
+    "page": 16,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OpenX"
+    ],
+    "description": "Open X-Embodiment is included in its original form as part of the training data mixture for the universal tokenizer.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "Open X-Embodiment [52], DROID [38], and BridgeV2 [60] are included in their original form.",
+    "page": 16,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is incorporated in its original format within the training mixture for the universal tokenizer.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "Open X-Embodiment [52], DROID [38], and BridgeV2 [60] are included in their original form.",
+    "page": 16,
+    "name": "BridgeData V2",
+    "aliases": [
+     "BridgeV2"
+    ],
+    "description": "BridgeV2 is included in its original form in the training mixture for the universal tokenizer.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Following Black et al. [7], his task was evaluated with models pretrained on the full π0 training mixture detailed in Black et al. [7] and fine-tuned with a small amount of high-quality, task-specific data.",
+    "page": 18,
+    "name": "π0",
+    "aliases": [
+     "pi0"
+    ],
+    "description": "π0 is a diffusion-based vision-language-action model trained on a large robot dataset mixture.",
+    "is_vla": true
+   },
+   {
+    "quote": "π0-FAST clearly outperforms the diffusion VLA when trained with the same amount of training compute, due to its faster convergence.",
+    "page": 18,
+    "name": "π0-FAST",
+    "aliases": [
+     "pi0-FAST"
+    ],
+    "description": "π0-FAST is an efficient vision-language-action model that uses fast action tokenization for faster training convergence.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We train on all successful episodes from the DROID dataset (75k episodes, 21M samples) for 240k iterations (≈3 episodes).",
+    "page": 18,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is a robot manipulation dataset containing 75k successful demonstration episodes.",
+    "collection": [
+     "human-collected",
+     "teleoperation"
+    ],
+    "embodiments": [
+     "franka-panda"
+    ],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ }
+]

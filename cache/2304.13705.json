@@ -1,0 +1,134 @@
+[
+ {
+  "models": [
+   {
+    "quote": "To address these challenges, we develop a simple yet novel algorithm, Action Chunking with Transformers (ACT), which learns a generative model over action sequences.",
+    "page": 1,
+    "name": "Action Chunking with Transformers",
+    "aliases": [
+     "ACT"
+    ],
+    "description": "Action Chunking with Transformers is an imitation learning algorithm that uses transformers to learn a generative model over action sequences.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We summarize the training and inference of ACT in Algorithms 1 and 2.",
+    "page": 6,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is an action chunking policy parameterized as a conditional variational autoencoder using transformer encoders and decoders.",
+    "is_vla": false
+   },
+   {
+    "quote": "BC-ConvMLP is the simplest yet most widely used baseline [69, 26], which processes the current image observations with a convolutional network, whose output features are concatenated with the joint positions to predict the action.",
+    "page": 8,
+    "name": "BC-ConvMLP",
+    "aliases": [],
+    "description": "BC-ConvMLP is a baseline imitation learning method that predicts robot actions from convolutional image features and joint positions using an MLP.",
+    "is_vla": false
+   },
+   {
+    "quote": "BeT [49] also leverages Transformers as the architecture, but withkeydifferences:(1)noactionchunking:themodelpredicts one action given the history of observations; and (2) the image observations are pre-processed by a separately trained frozen visual encoder.",
+    "page": 8,
+    "name": "BeT",
+    "aliases": [],
+    "description": "BeT is a transformer-based policy baseline that predicts actions without action chunking using a frozen visual encoder and discretized action bins with continuous offsets.",
+    "is_vla": false
+   },
+   {
+    "quote": "RT-1 [7] is another Transformer-based architecture that predicts one action from a fixed-length history of past observations.",
+    "page": 8,
+    "name": "RT-1",
+    "aliases": [],
+    "description": "RT-1 is a transformer-based vision-language-action architecture that predicts tokenized discrete actions from observation histories.",
+    "is_vla": true
+   },
+   {
+    "quote": "Lastly, VINN [42] is a non-parametric method that assumes access to the demonstrations at test time.",
+    "page": 8,
+    "name": "VINN",
+    "aliases": [],
+    "description": "VINN is a non-parametric imitation learning baseline that retrieves nearest-neighbor demonstration observations at inference time.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "ACT employs action chunking and temporal ensembling to mitigate compounding errors and better handle non-Markovian demonstrations.",
+    "page": 9,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is an imitation learning method that uses action chunking and temporal ensembling to handle non-Markovian demonstrations and reduce compounding errors.",
+    "is_vla": false
+   },
+   {
+    "quote": "For these tasks, we only compare with BeT, which has the highest task success rate so far.",
+    "page": 9,
+    "name": "BeT",
+    "aliases": [],
+    "description": "BeT is a behavioral cloning baseline evaluated on complex manipulation tasks.",
+    "is_vla": false
+   },
+   {
+    "quote": "We notice a performance drop for VINN, a non-parametric method.",
+    "page": 9,
+    "name": "VINN",
+    "aliases": [],
+    "description": "VINN is a non-parametric visual imitation learning method.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We now discuss limitations of the ALOHA hardware and the policy learning with ACT.",
+    "page": 15,
+    "name": "ACT",
+    "aliases": [],
+    "description": "ACT is an imitation learning policy architecture based on a conditional VAE and transformers.",
+    "is_vla": false
+   },
+   {
+    "quote": "For BeT, we found that increasing history length from 10 (as in original paper) to 100 greatly improves the performance.",
+    "page": 15,
+    "name": "BeT",
+    "aliases": [],
+    "description": "BeT is an imitation learning baseline evaluated with different history lengths.",
+    "is_vla": false
+   },
+   {
+    "quote": "For VINN, the k used when retrieving nearest neighbor is adaptively chosen with the lowest validation loss, same as the original paper.",
+    "page": 15,
+    "name": "VINN",
+    "aliases": [],
+    "description": "VINN is a non-parametric nearest-neighbor baseline for visual imitation.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

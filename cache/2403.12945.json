@@ -1,0 +1,217 @@
+[
+ {
+  "models": [],
+  "datasets": [
+   {
+    "quote": "In this work, we introduce DROID (Distributed Robot Interaction Dataset), an open-source robot manipulation dataset that provides for very high diversity and variability of scenes, tasks, and objects (see Table I).",
+    "page": 3,
+    "name": "DROID",
+    "aliases": [
+     "Distributed Robot Interaction Dataset"
+    ],
+    "description": "DROID is a large-scale robot manipulation dataset collected via teleoperation across diverse real-world scenes and tasks.",
+    "collection": [
+     "human-collected",
+     "teleoperation"
+    ],
+    "embodiments": [
+     "franka-panda"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "More recently, there has been a larger effort on pooling existing robot datasets into a coherent format, the Open X-Embodiment dataset (OXE) [39].",
+    "page": 2,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is an aggregated multi-robot dataset pooling data from multiple prior robot learning efforts.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "To this end, we use diffusion policies [7, 16, 21, 38, 54], which leverage denoising diffusion models for action prediction and have recently demonstrated strong performance across a range of applications.",
+    "page": 7,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion policies use denoising diffusion architectures to predict robot action sequences conditioned on visual, language, and proprioceptive inputs.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "All data is collected using the DROID teleoperation setup and training uses the same standardized policy learning backbone.",
+    "page": 7,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is a robot manipulation dataset collected via teleoperation across diverse environments and tasks.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "Policies co-trained with DROID also perform better than policies that leverage diverse, existing robot datasets in Open X-Embodiment (OXE).",
+    "page": 8,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is a diverse collection of robot manipulation datasets spanning multiple embodiments and scenes.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "For leveraging DROID during policy training, we simply mix training batches at a 50/50 ratio between the small in-domain dataset and the complete DROID dataset but excluding trajectories marked as “not successful”, which we find to work well in practice.",
+    "page": 7,
+    "model": "Diffusion Policy",
+    "dataset": "DROID",
+    "role": "co-training"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [
+   {
+    "quote": "In this work, we introduced DROID (Distributed Robot Interaction Dataset), a new robot manipulation dataset with a large diversity of scenes, tasks, objects and viewpoints.",
+    "page": 9,
+    "name": "DROID",
+    "aliases": [
+     "Distributed Robot Interaction Dataset"
+    ],
+    "description": "DROID is a robot manipulation dataset featuring a wide variety of scenes, tasks, objects, and viewpoints.",
+    "collection": [
+     "human-collected",
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "Our policy learning evaluations show that DROID is a valuable data resource for improving policy performance and robustness, even in comparison to existing large robot data sources like the Open X-Embodiment dataset [39].",
+    "page": 9,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "Open-X",
+     "OXE"
+    ],
+    "description": "Open X-Embodiment is a large robot dataset used to benchmark and compare data resources for robot policy learning.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We build our diffusion policy [7] training pipeline on the Robomimic codebase [37], which provides high quality implementations of a number of different imitation learning and offline RL algorithms.",
+    "page": 18,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "The authors implement a diffusion policy baseline on the Robomimic framework for imitation learning experiments.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "DROID contains robot manipulation demonstrations in a wide range of “in-the-wild” scenes across 52 buildings.",
+    "page": 17,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is a robot manipulation dataset containing demonstrations collected across diverse in-the-wild environments.",
+    "collection": [
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   },
+   {
+    "quote": "We also omitted data from the language table split of OXE to bring down the number of trajectories to a manageable scale (400K trajectories).",
+    "page": 19,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OXE"
+    ],
+    "description": "The Open X-Embodiment dataset provides multi-robot manipulation trajectories from diverse sources.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "DROID (Ours): Trains a diffusion policy, but mixes batches 50/50 between in-domain demonstrations and DROID trajectories.",
+    "page": 18,
+    "model": "Diffusion Policy",
+    "dataset": "DROID",
+    "role": "co-training"
+   },
+   {
+    "quote": "Thus, in this case, the No Co-training policy defined above trains one diffusion policy on the combined in-domain demonstrations, while the Co-training experiments sample batches via a 50/50 split of data from these combined in-domain demonstrations and data from either DROID or OXE [39].",
+    "page": 19,
+    "model": "Diffusion Policy",
+    "dataset": "Open X-Embodiment",
+    "role": "co-training"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ }
+]

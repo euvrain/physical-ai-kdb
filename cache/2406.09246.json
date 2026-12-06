@@ -1,0 +1,743 @@
+[
+ {
+  "models": [
+   {
+    "quote": "We introduce the OpenVLA model, a 7B-parameter vision-language-action model (VLA) trained on 970k robot demonstrations from the Open X-Embodiment dataset [1].",
+    "page": 4,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source 7B-parameter vision-language-action model trained on 970k robot demonstrations from the Open X-Embodiment dataset.",
+    "is_vla": true
+   },
+   {
+    "quote": "Most closely related, RT-2-X [1] trains a 55B-parameter VLA policy on the Open X-Embodiment dataset and demonstrates state-of-the-art generalist manipulation policy performance.",
+    "page": 3,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a 55B-parameter vision-language-action model trained on the Open X-Embodiment dataset.",
+    "is_vla": true
+   },
+   {
+    "quote": "By building off of strong foundation models trained on Internet-scale data, VLAs such as RT-2 [7] demonstrate impressive robustness results, as well as an ability to generalize to novel objects and tasks, setting a new standard for generalist robot policies.",
+    "page": 2,
+    "name": "RT-2",
+    "aliases": [],
+    "description": "RT-2 is a vision-language-action model built on foundation models trained on Internet-scale data.",
+    "is_vla": true
+   },
+   {
+    "quote": "Notably, Octo [5] trains a generalist policy that can control multiple robots out-of-the-box and allows for flexible fine-tuning to new robot setups.",
+    "page": 3,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot manipulation policy designed to control multiple robot embodiments out of the box and support fine-tuning.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "OpenVLA consists of a pretrained visually-conditioned language model backbone that captures visual features at multiple granularities, fine-tuned on a large, diverse dataset of 970k robot manipulation trajectories from the Open-X Embodiment [1] dataset—a dataset that spans a wide range of robot embodiments, tasks, and scenes.",
+    "page": 2,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a diverse multi-robot dataset spanning multiple embodiments, scenes, and manipulation tasks.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "pooled"
+    ],
+    "embodiments": [],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We introduce the OpenVLA model, a 7B-parameter vision-language-action model (VLA) trained on 970k robot demonstrations from the Open X-Embodiment dataset [1].",
+    "page": 4,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "Most closely related, RT-2-X [1] trains a 55B-parameter VLA policy on the Open X-Embodiment dataset and demonstrates state-of-the-art generalist manipulation policy performance.",
+    "page": 3,
+    "model": "RT-2-X",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "To train OpenVLA, we fine-tune a pretrained Prismatic-7B VLM backbone for robot action prediction (see Fig. 2).",
+    "page": 5,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model trained by fine-tuning a Prismatic-7B VLM backbone for robot action prediction.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-2-X (55B parameters) is a state-of-the-art, closed-source VLA that leverages Internet-pretrained vision and language backbones.",
+    "page": 8,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a 55B-parameter closed-source vision-language-action model based on Internet-pretrained backbones.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-1-X (35M parameters) and Octo (93M parameters) are transformer policies trained from scratch on subsets of the OpenX dataset; Octo is the state-of-the-art model among open-source manipulation policies.",
+    "page": 8,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT-1-X is a 35M-parameter transformer policy trained from scratch on OpenX data.",
+    "is_vla": false
+   },
+   {
+    "quote": "RT-1-X (35M parameters) and Octo (93M parameters) are transformer policies trained from scratch on subsets of the OpenX dataset; Octo is the state-of-the-art model among open-source manipulation policies.",
+    "page": 8,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is an open-source 93M-parameter transformer manipulation policy trained from scratch on OpenX data.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "We leverage the Open X-Embodiment dataset [1] (OpenX) as a base to curate our training dataset.",
+    "page": 5,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "The Open X-Embodiment dataset serves as the base for curating the training dataset for OpenVLA.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "We also experimented with incorporating a few additional datasets into our training mixture that were added to the OpenX dataset since the release of Octo, including the DROID dataset [11], although at a conservative mixture weight of 10%.",
+    "page": 5,
+    "name": "DROID",
+    "aliases": [],
+    "description": "DROID is an additional robot dataset added to the OpenX dataset since Octo's release and tested in the training mixture.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "Concretely, LLaVA improved upon IDEFICS-1 by 35% in absolute success rate, averaged across five language grounding tasks in a BridgeData V2 sink environment.",
+    "page": 6,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 includes a sink environment used to evaluate language grounding tasks.",
+    "collection": [
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "We leverage the Open X-Embodiment dataset [1] (OpenX) as a base to curate our training dataset.",
+    "page": 5,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "In this work, we presented OpenVLA, a state-of-the-art, open-source vision-language-action model that obtains strong performance for cross-embodiment robot control out-of-the-box.",
+    "page": 11,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action model for generalist cross-embodiment robot manipulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "We compare to Diffusion Policy [3], a state-of-the-art data-efficient imitation learning approach, trained from scratch.",
+    "page": 9,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an imitation learning policy that represents action generation as a diffusion process.",
+    "is_vla": false
+   },
+   {
+    "quote": "Diffusion Policy (matched) uses a single image as input, has no proprioceptive information and no observation history, and predicts a single relative position control action without action chunking.",
+    "page": 9,
+    "name": "Diffusion Policy (matched)",
+    "aliases": [],
+    "description": "Diffusion Policy (matched) is a variant of Diffusion Policy configured with single-image inputs and single relative action outputs without observation history or chunking.",
+    "is_vla": false
+   },
+   {
+    "quote": "Additionally, we evaluate Octo [5] fine-tuned on the target dataset, since it is currently the best generalist policy that supports fine-tuning (fine-tuning of RT-2-X is not supported through its inference API).",
+    "page": 9,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is an open-source generalist robot policy evaluated as a fine-tuning baseline.",
+    "is_vla": false
+   },
+   {
+    "quote": "Additionally, we evaluate Octo [5] fine-tuned on the target dataset, since it is currently the best generalist policy that supports fine-tuning (fine-tuning of RT-2-X is not supported through its inference API).",
+    "page": 9,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a closed vision-language-action generalist model evaluated via its inference API.",
+    "is_vla": true
+   },
+   {
+    "quote": "Finally, as an ablation experiment, we compare to OpenVLA (scratch), where we directly fine-tune the underlying base Prismatic VLM on the target robot setup – rather than fine-tuning the OpenX-pretrained OpenVLA model – to assess the benefit of large-scale robot pretraining.",
+    "page": 9,
+    "name": "OpenVLA (scratch)",
+    "aliases": [],
+    "description": "OpenVLA (scratch) is an ablation baseline that fine-tunes the base Prismatic vision-language model directly on target robot data without robot pretraining.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "Mean success ± StdErr computed across 8 representative BridgeData V2 tasks [6] and 80 rollouts per approach (see Table 5 for details).",
+    "page": 10,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 is a robot dataset with representative manipulation tasks used for evaluating policy performance.",
+    "collection": [
+     "teleoperation",
+     "human-collected",
+     "scripted-policy"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": [
+     "manipulation"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [],
+  "datasets": [],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "We remove DROID for the last third of training due to slow learning progress (see Section 3.3) and re-distribute its mixture weights across all other datasets.",
+    "page": 21,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a robot manipulation model trained on a multi-dataset mixture that includes DROID.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [],
+  "trained_on": [
+   {
+    "quote": "We remove DROID for the last third of training due to slow learning progress (see Section 3.3) and re-distribute its mixture weights across all other datasets.",
+    "page": 21,
+    "model": "OpenVLA",
+    "dataset": "DROID",
+    "role": "pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "OpenVLAachievesstrongestperformancein themajorityofthetasksandhasthehighestaggregatesuccessrateamongthegeneralistpolicies.",
+    "page": 26,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a generalist vision-language-action policy evaluated on manipulation tasks across multiple robot setups.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-2-Xalsoshowsgoodperformance,outperformingRT-1-XandOcto,thoughitdoesnotperform aswellasOpenVLA.",
+    "page": 26,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a generalist vision-language-action model baseline evaluated on generalization tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "RT-1-XandOctogenerallyexperiencedifficultyinthesegeneralizationtasks.",
+    "page": 26,
+    "name": "RT-1-X",
+    "aliases": [],
+    "description": "RT-1-X is a multi-robot policy evaluated as a baseline on generalization tasks.",
+    "is_vla": false
+   },
+   {
+    "quote": "RT-1-XandOctogenerallyexperiencedifficultyinthesegeneralizationtasks.",
+    "page": 26,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot policy baseline evaluated on BridgeData V2 and Google robot generalization tasks.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "The original BridgeData V2 dataset includes demonstrations of the following seven tasks in this specific sink environment: “FlipPotUpright”,“PutCarrotonPlate”,“PutCupfromCounter(or DryingRack)intoSink”,“PutEggplantintoPot”,“PutKnifeonCuttingBoard”,“PutSpooninPot”, and“TurnLeverVerticaltoFront”.",
+    "page": 25,
+    "name": "BridgeData V2",
+    "aliases": [
+     "BridgeData V2 dataset"
+    ],
+    "description": "BridgeData V2 contains demonstrations for multiple tasks including sink environment tasks.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": [
+     "manipulation",
+     "pick-and-place"
+    ]
+   }
+  ],
+  "trained_on": [],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "During the development of the OpenVLA model, we discovered that the original version of the BridgeData V2 dataset contained many transitions with all-zero (no-op) actions.",
+    "page": 32,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action model.",
+    "is_vla": true
+   },
+   {
+    "quote": "However,OpenVLAandOctoachievehigher performance in the more diverse multi-instruction tasks (“Move <object> onto Plate”, “Knock <object>Over”,and“Cover<object>withTowel”).",
+    "page": 31,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot model evaluated on multi-instruction tasks.",
+    "is_vla": true
+   },
+   {
+    "quote": "We find that Diffusion Policy demonstrates strongperformanceonthesingle-instructionFranka-Tabletoptasks(e.g.,“PutCarrotinBowl”and “PourCorninPot”),outperformingothermethods.",
+    "page": 31,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an imitation learning policy used as a baseline on tabletop manipulation tasks.",
+    "is_vla": false
+   },
+   {
+    "quote": "Asdiscussedpreviously,OpenVLAispretrainedonalarger subsetofOpenXdatathanRT-2-XandusesafusedSigLIP-DinoV2visionbackboneratherthana singlevisualencoder.",
+    "page": 32,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a vision-language-action model trained on Open X-Embodiment data.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "During the development of the OpenVLA model, we discovered that the original version of the BridgeData V2 dataset contained many transitions with all-zero (no-op) actions.",
+    "page": 32,
+    "name": "BridgeData V2",
+    "aliases": [
+     "BridgeDataV2"
+    ],
+    "description": "BridgeData V2 is a robot dataset containing demonstrations for manipulation tasks.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [
+     "widowx-250"
+    ],
+    "tasks": []
+   },
+   {
+    "quote": "Asdiscussedpreviously,OpenVLAispretrainedonalarger subsetofOpenXdatathanRT-2-XandusesafusedSigLIP-DinoV2visionbackboneratherthana singlevisualencoder.",
+    "page": 32,
+    "name": "Open X-Embodiment",
+    "aliases": [
+     "OpenX"
+    ],
+    "description": "Open X-Embodiment is a multi-robot dataset used for pretraining generalist robot models.",
+    "collection": [
+     "pooled",
+     "cross-embodiment-pooling"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "Asdiscussedpreviously,OpenVLAispretrainedonalarger subsetofOpenXdatathanRT-2-XandusesafusedSigLIP-DinoV2visionbackboneratherthana singlevisualencoder.",
+    "page": 32,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "Asdiscussedpreviously,OpenVLAispretrainedonalarger subsetofOpenXdatathanRT-2-XandusesafusedSigLIP-DinoV2visionbackboneratherthana singlevisualencoder.",
+    "page": 32,
+    "model": "RT-2-X",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Therefore, wereporttheperformanceofRT-2-Xwhenalwaysqueryingthesecond-most-likelyaction,asdoneintheOpenX-Embodimentproject[1].",
+    "page": 33,
+    "name": "RT-2-X",
+    "aliases": [],
+    "description": "RT-2-X is a vision-language-action baseline model evaluated by querying its second-most-likely action prediction.",
+    "is_vla": true
+   },
+   {
+    "quote": "AsdiscussedinSection3.3,OpenVLAistrainedonalargedatasetofrobotembodiments,scenes,andtasksfromtheOpenX-Embodimentdataset[1](OpenX).",
+    "page": 33,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is an open-source vision-language-action model trained across diverse robot embodiments and tasks from Open X-Embodiment.",
+    "is_vla": true
+   },
+   {
+    "quote": "WecomparetheoriginalOpenVLAmodelwithOpenVLA-Bridge,which is produced by taking the same pretrained VLM as OpenVLA (Prismatic VLM [44]) and fine-tuningitsolelyonBridgeDataV2[6]ratherthantheentireOpenXtrainingmixturediscussedinAppendixA.",
+    "page": 33,
+    "name": "OpenVLA-Bridge",
+    "aliases": [],
+    "description": "OpenVLA-Bridge is an ablation variant of OpenVLA fine-tuned solely on BridgeData V2 without Open X-Embodiment pretraining.",
+    "is_vla": true
+   },
+   {
+    "quote": "Weinstantiateamodel, OpenVLA-Bridge-SigLIP,whichisaversionofOpenVLAthatistrainedonlyonBridgeDataV2andconsistsofonlytheSigLIPencoderas the vision backbone.",
+    "page": 33,
+    "name": "OpenVLA-Bridge-SigLIP",
+    "aliases": [],
+    "description": "OpenVLA-Bridge-SigLIP is an ablation model trained only on BridgeData V2 that uses solely a SigLIP vision encoder rather than a fused vision backbone.",
+    "is_vla": true
+   }
+  ],
+  "datasets": [
+   {
+    "quote": "AsdiscussedinSection3.3,OpenVLAistrainedonalargedatasetofrobotembodiments,scenes,andtasksfromtheOpenX-Embodimentdataset[1](OpenX).",
+    "page": 33,
+    "name": "Open X-Embodiment",
+    "aliases": [],
+    "description": "Open X-Embodiment is a large multi-embodiment dataset spanning various robot setups and tasks.",
+    "collection": [
+     "cross-embodiment-pooling",
+     "teleoperation"
+    ],
+    "embodiments": [],
+    "tasks": []
+   },
+   {
+    "quote": "WecomparetheoriginalOpenVLAmodelwithOpenVLA-Bridge,which is produced by taking the same pretrained VLM as OpenVLA (Prismatic VLM [44]) and fine-tuningitsolelyonBridgeDataV2[6]ratherthantheentireOpenXtrainingmixturediscussedinAppendixA.",
+    "page": 33,
+    "name": "BridgeData V2",
+    "aliases": [],
+    "description": "BridgeData V2 is a dataset of robot manipulation demonstrations collected on a WidowX arm.",
+    "collection": [
+     "teleoperation",
+     "human-collected"
+    ],
+    "embodiments": [],
+    "tasks": []
+   }
+  ],
+  "trained_on": [
+   {
+    "quote": "AsdiscussedinSection3.3,OpenVLAistrainedonalargedatasetofrobotembodiments,scenes,andtasksfromtheOpenX-Embodimentdataset[1](OpenX).",
+    "page": 33,
+    "model": "OpenVLA",
+    "dataset": "Open X-Embodiment",
+    "role": "cross-embodiment-pretraining"
+   },
+   {
+    "quote": "WecomparetheoriginalOpenVLAmodelwithOpenVLA-Bridge,which is produced by taking the same pretrained VLM as OpenVLA (Prismatic VLM [44]) and fine-tuningitsolelyonBridgeDataV2[6]ratherthantheentireOpenXtrainingmixturediscussedinAppendixA.",
+    "page": 33,
+    "model": "OpenVLA-Bridge",
+    "dataset": "BridgeData V2",
+    "role": "fine-tuning"
+   },
+   {
+    "quote": "Weinstantiateamodel, OpenVLA-Bridge-SigLIP,whichisaversionofOpenVLAthatistrainedonlyonBridgeDataV2andconsistsofonlytheSigLIPencoderas the vision backbone.",
+    "page": 33,
+    "model": "OpenVLA-Bridge-SigLIP",
+    "dataset": "BridgeData V2",
+    "role": "fine-tuning"
+   }
+  ],
+  "results": []
+ },
+ {
+  "models": [
+   {
+    "quote": "Importantly,weobservethatOpenVLAcan beeffectivelyadaptedtotasksintheLIBEROsimulationenvironments,asitobtainshighestaverage successrateandrankamongthetestedmethods.",
+    "page": 37,
+    "name": "OpenVLA",
+    "aliases": [],
+    "description": "OpenVLA is a vision-language-action model that can be fine-tuned via LoRA for robot manipulation tasks in simulation.",
+    "is_vla": true
+   },
+   {
+    "quote": "Weseeevidenceforthisnotionintheresults obtained by Octo – another policy pretrained on large amounts of real-world robot data – which alsoonlyachievesasmallboostinoverallperformancerelativetoasimple,strongbaselinesuchas DiffusionPolicytrainedfromscratch.",
+    "page": 37,
+    "name": "Octo",
+    "aliases": [],
+    "description": "Octo is a generalist robot policy pretrained on large amounts of real-world robot data.",
+    "is_vla": false
+   },
+   {
+    "quote": "8WeusetheimplementationofDiffusionPolicythatisdescribedintheDROIDdatasetpaper[11],which conditionsactiongenerationonDistilBERT[117]languageembeddingsofthetasklabel.",
+    "page": 37,
+    "name": "Diffusion Policy",
+    "aliases": [],
+    "description": "Diffusion Policy is an action generation baseline conditioned on language embeddings of the task label.",
+    "is_vla": false
+   }
+  ],
+  "datasets": [],
+  "trained_on": [],
+  "results": [
+   {
+    "model": "Diffusion Policy",
+    "page": 37,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "78.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 37,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "92.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 37,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "68.3",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 37,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "50.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Diffusion Policy",
+    "page": 37,
+    "row_label": "DiffusionPolicyfromscratch",
+    "column_header": "SR(↑)",
+    "value": "72.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 37,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "78.9",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 37,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "85.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 37,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "84.6",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 37,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "51.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "Octo",
+    "page": 37,
+    "row_label": "Octofine-tuned",
+    "column_header": "SR(↑)",
+    "value": "75.1",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 37,
+    "row_label": "OpenVLAfine-tuned(ours)",
+    "column_header": "SR(↑)",
+    "value": "84.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-spatial",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 37,
+    "row_label": "OpenVLAfine-tuned(ours)",
+    "column_header": "SR(↑)",
+    "value": "88.4",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-object",
+    "task": "pick-and-place",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 37,
+    "row_label": "OpenVLAfine-tuned(ours)",
+    "column_header": "SR(↑)",
+    "value": "79.2",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-goal",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 37,
+    "row_label": "OpenVLAfine-tuned(ours)",
+    "column_header": "SR(↑)",
+    "value": "53.7",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero-long",
+    "task": "long-horizon-manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   },
+   {
+    "model": "OpenVLA",
+    "page": 37,
+    "row_label": "OpenVLAfine-tuned(ours)",
+    "column_header": "SR(↑)",
+    "value": "76.5",
+    "metric": "success rate (%)",
+    "benchmark": "libero",
+    "suite": "libero",
+    "task": "manipulation",
+    "embodiment": "franka-panda",
+    "perturbation": null,
+    "trials": 500
+   }
+  ]
+ }
+]
