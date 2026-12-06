@@ -16,6 +16,7 @@ from __future__ import annotations
 import functools
 import json
 import re
+import threading
 from pathlib import Path
 
 from kdb_tools.actions import Context
@@ -59,11 +60,17 @@ class Answer(BaseModel):
 TABLES = ("papers", "models", "datasets", "trained_on", "results", "contested", "computations", "analyses")
 
 
+# The model can call several tools at once, and Pydantic AI runs them in parallel threads. A DuckDB
+# connection refuses a second call while one is running, so the tools take turns on the lake.
+LAKE_LOCK = threading.RLock()
+
+
 def _retry(fn):
     @functools.wraps(fn)
     def wrapped(*args, **kwargs):
         try:
-            return fn(*args, **kwargs)
+            with LAKE_LOCK:
+                return fn(*args, **kwargs)
         except ToolInputError as e:  # a call the model should correct: it gets the message
             raise ModelRetry(str(e)) from e
     return wrapped
@@ -216,6 +223,10 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[K
 
     @agent.output_validator
     def claims_cite_real_evidence(ctx: RunContext[KdbTools], answer: Answer) -> Answer:
+        with LAKE_LOCK:
+            return _check_claims(ctx, answer)
+
+    def _check_claims(ctx: RunContext[KdbTools], answer: Answer) -> Answer:
         if answer.answerable and not answer.claims:
             raise ModelRetry("an answerable question needs claims; or set answerable to false")
         for c in answer.claims:
